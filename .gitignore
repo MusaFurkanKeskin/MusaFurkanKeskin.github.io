@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+# CV import tool: kept on this computer only
+_build/parse_cv.py

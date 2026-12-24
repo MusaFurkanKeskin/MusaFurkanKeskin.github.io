@@ -1,0 +1,1472 @@
+[
+ {
+  "id": "B3",
+  "type": "chapter",
+  "authors": "J. Cosmas, K. Ali, M. Araújo, B. Béchadergue, H. Chen, D. A. Dupleich, G. Eappen, M. F. Keskin, M. Goodarzi, H. Guo, et al.",
+  "title": "Towards Joint Communication and Sensing",
+  "venue": "in Towards Sustainable and Trustworthy 6G: Challenges, Enablers, and Architectural Design, edited by O. Bulakci, X. Li, M. Gramaglia, A. Gavras, M. Uusitalo, P. Rugeland and M. Boldi. pp. 121—158. Now Publishers, 2023",
+  "year": 2023,
+  "doi": "10.1561/9781638282396.ch4",
+  "status": "published"
+ },
+ {
+  "id": "B2",
+  "type": "chapter",
+  "authors": "M. R. Gholami, M. F. Keskin, S. Gezici, and M. Jansson",
+  "title": "Cooperative Positioning in Wireless Networks",
+  "venue": "Wiley Encyclopedia of Electrical and Electronics Engineering, 2016, pp. 1–19",
+  "year": 2016,
+  "doi": "10.1002/047134608X.W8302",
+  "status": "published"
+ },
+ {
+  "id": "B1",
+  "type": "chapter",
+  "authors": "H. Ergezer, M. F. Keskin, and O. Gunay",
+  "title": "Real-Time Radar, Target, and Environment Simulator",
+  "venue": "in Simulation and Modeling Methodologies, Technologies and Applications. Springer, 2015, pp. 217–234",
+  "year": 2015,
+  "doi": "10.1007/978-3-319-26470-7_11",
+  "status": "published"
+ },
+ {
+  "id": "J73",
+  "type": "journal",
+  "authors": "M. Marchese, D. Tagliaferri, H. Wymeersch, M. F. Keskin, E. Viterbo, and P. Savazzi",
+  "title": "Beyond Legacy OFDM: A Mobility-Adaptive Multi-Gear Framework for 6G",
+  "venue": "IEEE Wireless Communications, accepted for publication, Nov. 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "accepted"
+ },
+ {
+  "id": "J72",
+  "type": "journal",
+  "authors": "M. Marchese, M. F. Keskin, P. Savazzi, and H. Wymeersch",
+  "title": "Exploiting Structural Sparsity and Delay-Doppler Decoupling for Low-Complexity OTFS-ISAC Receivers",
+  "venue": "IEEE Open Journal of the Communications Society, accepted for publication, Oct. 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "accepted"
+ },
+ {
+  "id": "J71",
+  "type": "journal",
+  "authors": "M. F. Keskin, M. Srinivasan, O. Gunlu, H. Chen, P. Papadimitratos, M. Almgren, Z. S. He, and H. Wymeersch",
+  "title": "Multi-Domain Security for 6G ISAC: Challenges and Opportunities in Transportation",
+  "venue": "IEEE Communications Magazine, vol. 64, no. 9, pp. 70–77, Sep. 2026",
+  "year": 2026,
+  "doi": "10.1109/MCOM.001.2500712",
+  "status": "published"
+ },
+ {
+  "id": "J70",
+  "type": "journal",
+  "authors": "B. Chatelier, V. Corlay, M. F. Keskin, M. Crussiere, H. Wymeersch, and L. L. Magoarou",
+  "title": "Model-based Neural Data Augmentation for sub-wavelength Radio Localization",
+  "venue": "IEEE Transactions on Wireless Communications, accepted for publication, July 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "accepted"
+ },
+ {
+  "id": "J69",
+  "type": "journal",
+  "authors": "X. Zhang, Y. Ge, O. Kaltiokallio, M. F. Keskin, H. Wymeersch, and M. Valkama",
+  "title": "Exploiting Double-Bounce Paths in Snapshot Radio SLAM: Bounds, Algorithms and Experiments",
+  "venue": "IEEE Transactions on Wireless Communications, vol. 25, pp. 20836–20851, 2026",
+  "year": 2026,
+  "doi": "10.1109/TWC.2026.3713594",
+  "status": "published"
+ },
+ {
+  "id": "J68",
+  "type": "journal",
+  "authors": "Y. Ettefagh, S. Saleh, M. F. Keskin, H. Chen, G. Seco-Granados, and H. Wymeersch",
+  "title": "Integrated Cellular and LEO-based Positioning and Synchronization under User Mobility",
+  "venue": "IEEE Transactions on Vehicular Technology, vol. 75, no. 7, pp. 13877–13892, July 2026",
+  "year": 2026,
+  "doi": "10.1109/TVT.2026.3662565",
+  "status": "published"
+ },
+ {
+  "id": "J67",
+  "type": "journal",
+  "authors": "Y. Zhang, F. Soualle, M. F. Keskin, Y. Liu, L. Wu, J. A. del Peral-Rosado, B. Shankar, G. Seco-Granados, H. Wymeersch, and T. Y. Al-Naffouri",
+  "title": "Distributed Integrated Sensing, Localization, and Communications over LEO Satellite Constellations",
+  "venue": "IEEE Wireless Communications Magazine, vol. 33, no. 3, pp. 57–65, June 2026",
+  "year": 2026,
+  "doi": "10.1109/MWC.2026.3653839",
+  "status": "published"
+ },
+ {
+  "id": "J66",
+  "type": "journal",
+  "authors": "Y. Ettefagh, M. F. Keskin, K. Keykhosravi, G. Seco-Granados, and H. Wymeersch",
+  "title": "Frugal RIS-aided 3D Localization with CFO under LoS and NLoS Conditions",
+  "venue": "IEEE Transactions on Vehicular Technology, vol. 75, no. 6, pp. 10279–10294, June 2026",
+  "year": 2026,
+  "doi": "10.1109/TVT.2025.3638972",
+  "status": "published"
+ },
+ {
+  "id": "J65",
+  "type": "journal",
+  "authors": "A. Fadakar, Y. Zhang, H. Chen, M. F. Keskin, H. Wymeersch, and A. F. Molisch",
+  "title": "Hybrid Codebook Design for Localization Using Electromagnetically Reconfigurable Fluid Antenna System",
+  "venue": "IEEE Journal of Selected Topics in Signal Processing, vol. 20, no. 3, pp. 371–388, April 2026",
+  "year": 2026,
+  "doi": "10.1109/JSTSP.2026.3673038",
+  "status": "published"
+ },
+ {
+  "id": "J64",
+  "type": "journal",
+  "authors": "R. Ghazalian, P. Zheng, H. Chen, C. Ozturk, M. F. Keskin, V. Sciancalepore, S. Gezici, T. Y. Al-Naffouri, and H. Wymeersch",
+  "title": "Calibration in RIS-aided Integrated Sensing, Localization and Communication Systems",
+  "venue": "IEEE Wireless Communications Magazine, vol. 33, no. 2, pp. 200–207, April 2026",
+  "year": 2026,
+  "doi": "10.1109/MWC.2025.3600619",
+  "status": "published"
+ },
+ {
+  "id": "J63",
+  "type": "journal",
+  "authors": "S. Saleh, S. Dwivedi, R. Whiton, P. Hammarberg, M. F. Keskin, J. Equi, H. Chen, F. Munier, O. Eriksson, F. Gunnarsson, F. Tufvesson, and H. Wymeersch",
+  "title": "Vehicular Wireless Positioning – A Survey",
+  "venue": "IEEE Communications Surveys & Tutorials, vol. 28, pp. 5792–5832, 2026",
+  "year": 2026,
+  "doi": "10.1109/COMST.2026.3674599",
+  "status": "published"
+ },
+ {
+  "id": "J62",
+  "type": "journal",
+  "authors": "B. Sun, M. F. Keskin, A. Pourafzal, H. Chen, M. Rahal, J. Talvitie, H. Wymeersch, and M. Valkama",
+  "title": "Near-Field RIS-Aided Localization Under Deliberate Model Misspecification: Bounds and Algorithms",
+  "venue": "IEEE Transactions on Wireless Communications, vol. 25, pp. 13945–13961, 2026",
+  "year": 2026,
+  "doi": "10.1109/TWC.2026.3672291",
+  "status": "published"
+ },
+ {
+  "id": "J61",
+  "type": "journal",
+  "authors": "Y. Wu, L. Sanguinetti, M. F. Keskin, U. Gustavsson, A. Graell i Amat, and H. Wymeersch",
+  "title": "Uplink Cell-Free Massive MIMO OFDM with Phase Noise-Aware Channel Estimation: Separate and Shared LOs",
+  "venue": "IEEE Transactions on Wireless Communications, vol. 25, pp. 1656–1673, 2026",
+  "year": 2026,
+  "doi": "10.1109/TWC.2025.3592289",
+  "status": "published"
+ },
+ {
+  "id": "J60",
+  "type": "journal",
+  "authors": "Z. Du, J. Xu, Y. Xiong, J. Wang, M. F. Keskin, H. Wymeersch, F. Liu, and S. Jin",
+  "title": "Probabilistic Constellation Shaping for OFDM ISAC Signals Under Temporal-Frequency Filtering",
+  "venue": "IEEE Transactions on Wireless Communications, vol. 25, pp. 12914–12929, 2026",
+  "year": 2026,
+  "doi": "10.1109/TWC.2026.3660948",
+  "status": "published"
+ },
+ {
+  "id": "J59",
+  "type": "journal",
+  "authors": "K. Zhang, Y. Liu, Z. Wang, W. Yuan, M. F. Keskin, H. Wymeersch, and S. Xia",
+  "title": "Joint Design of Radar Receive Filter and Unimodular ISAC Waveform with Sidelobe Level Control",
+  "venue": "IEEE Transactions on Communications, vol. 73, no. 12, pp. 15053–15067, Dec. 2025",
+  "year": 2025,
+  "doi": "10.1109/TCOMM.2025.3608361",
+  "status": "published"
+ },
+ {
+  "id": "J58",
+  "type": "journal",
+  "authors": "H. Wymeersch, et. al.",
+  "title": "Cross-layer Integrated Sensing and Communication: A Joint Industrial and Academic Perspective",
+  "venue": "IEEE Open Journal of the Communications Society, vol. 6, pp. 6966–7015, 2025",
+  "year": 2025,
+  "doi": "10.1109/OJCOMS.2025.3595459",
+  "status": "published"
+ },
+ {
+  "id": "J57",
+  "type": "journal",
+  "authors": "Y. Ge, O. Kaltiokallio, E. Rastorgueva-Foi, M. F. Keskin, H. Chen, G. Jornod, J. Talvitie, M. Valkama, F. Hofmann, and H. Wymeersch",
+  "title": "Sensing with Mobile Devices through Radio SLAM: Models, Methods, Opportunities, and Challenges",
+  "venue": "IEEE Communications Magazine, vol. 63, no. 12, pp. 80–87, Dec. 2025",
+  "year": 2025,
+  "doi": "10.1109/MCOM.001.2500060",
+  "status": "published"
+ },
+ {
+  "id": "J56",
+  "type": "journal",
+  "authors": "M. K. Ercan, A. Pourafzal, M. F. Keskin, S. Gezici, and H. Wymeersch",
+  "title": "RIS-Aided NLoS Monostatic Multi-Target Sensing under Angle-Doppler Coupling",
+  "venue": "IEEE Transactions on Vehicular Technology, vol. 74, no. 12, pp. 19141–19158, Dec. 2025",
+  "year": 2025,
+  "doi": "10.1109/TVT.2025.3585281",
+  "status": "published"
+ },
+ {
+  "id": "J55",
+  "type": "journal",
+  "authors": "H. Kim, N. Amani, M. F. Keskin, Z. S. He, J. Gil, G. Seco-Granados, and H. Wymeersch",
+  "title": "RIS-Enabled Self-Localization with FMCW Radar",
+  "venue": "IEEE Transactions on Vehicular Technology, vol. 74, no. 11, pp. 18255–18260, Nov. 2025",
+  "year": 2025,
+  "doi": "10.1109/TVT.2025.3580602",
+  "status": "published"
+ },
+ {
+  "id": "J54",
+  "type": "journal",
+  "authors": "Y. Lai, S. Yang, M. F. Keskin, H. Wymeersch, L. Kong, and W. Yi",
+  "title": "Joint Detection and Localization with an Efficient Censoring Method for Distributed Monopulse Radars under Communication Constraints",
+  "venue": "IEEE Transactions on Aerospace and Electronic Systems, vol. 61, no. 5, pp. 12702–12724, Oct. 2025",
+  "year": 2025,
+  "doi": "10.1109/TAES.2025.3575059",
+  "status": "published"
+ },
+ {
+  "id": "J53",
+  "type": "journal",
+  "authors": "A. Fadakar, M. F. Keskin, H. Chen, and H. Wymeersch",
+  "title": "Mutual Coupling-Aware Localization for RIS-Assisted ISAC Systems",
+  "venue": "IEEE Transactions on Cognitive Communications and Networking, vol. 11, no. 5, pp. 2938–2954, Oct. 2025",
+  "year": 2025,
+  "doi": "10.1109/TCCN.2025.3565541",
+  "status": "published"
+ },
+ {
+  "id": "J52",
+  "type": "journal",
+  "authors": "M. F. Keskin, M. M. Mojahedian, J. O. Lacruz, C. Marcus, O. Eriksson, A. Giorgetti, J. Widmer, and H. Wymeersch",
+  "title": "Fundamental Trade-Offs in Monostatic ISAC: A Holistic Investigation Towards 6G",
+  "venue": "IEEE Transactions on Wireless Communications, vol. 24, no. 9, pp. 7856–7873, Sept. 2025",
+  "year": 2025,
+  "doi": "10.1109/TWC.2025.3563197",
+  "status": "published"
+ },
+ {
+  "id": "J51",
+  "type": "journal",
+  "authors": "Y. Zhang, H. Chen, M. F. Keskin, A. Pourafzal, P. Zheng, H. Wymeersch, and T. Y. Al-Naffouri",
+  "title": "Privacy Preservation in MIMO-OFDM Localization Systems: A Beamforming Approach",
+  "venue": "IEEE Wireless Communications Letters, vol. 14, no. 7, pp. 1979–1983, July 2025",
+  "year": 2025,
+  "doi": "10.1109/LWC.2025.3560219",
+  "status": "published"
+ },
+ {
+  "id": "J50",
+  "type": "journal",
+  "authors": "S. Saleh, P. Zheng, X. Liu, H. Chen, M. F. Keskin, B. Priyanto, M. Beale, Y. Ettefagh, G. Seco-Granados, T. Y. Al-Naffouri, and H. Wymeersch",
+  "title": "Integrated 6G TN and NTN Localization: Challenges, Opportunities, and Advancements",
+  "venue": "IEEE Communications Standards Magazine, vol. 9, no. 2, pp. 63–71, June 2025",
+  "year": 2025,
+  "doi": "10.1109/MCOMSTD.2025.3569014",
+  "status": "published"
+ },
+ {
+  "id": "J49",
+  "type": "journal",
+  "authors": "H. Huang, M. F. Keskin, H. Wymeersch, X. Cai, L. Wu, J. Thunberg, and F. Tufvesson",
+  "title": "Hybrid Precoder Design for Angle-of-Departure Estimation with Limited-Resolution Phase Shifters",
+  "venue": "IEEE Transactions on Communications, vol. 73, no. 6, pp. 4439–4453, June 2025",
+  "year": 2025,
+  "doi": "10.1109/TCOMM.2024.3487517",
+  "status": "published"
+ },
+ {
+  "id": "J48",
+  "type": "journal",
+  "authors": "H. Guo, H. Wymeersch, B. Makki, H. Chen, Y. Wu, G. Durisi, M. F. Keskin, M. H. Moghaddam, C. Madapatha, H. Yu, P. Hammarberg, H. Kim, and T. Svensson",
+  "title": "Integrated Communication, Localization, and Sensing in 6G D-MIMO Networks",
+  "venue": "IEEE Wireless Communications Magazine, vol. 32, no. 2, pp. 214–221, April 2025",
+  "year": 2025,
+  "doi": "10.1109/MWC.007.2400117",
+  "status": "published"
+ },
+ {
+  "id": "J47",
+  "type": "journal",
+  "authors": "A. Fascista, B. Deutschmann, M. F. Keskin, T. Wilding, A. Coluccia, K. Witrisal, E. Leitinger, G. Seco-Granados, and H. Wymeersch",
+  "title": "Joint Localization, Synchronization and Mapping via Phase-Coherent Distributed Arrays",
+  "venue": "IEEE Journal of Selected Topics in Signal Processing, vol. 19, no. 2, pp. 412–429, March 2025",
+  "year": 2025,
+  "doi": "10.1109/JSTSP.2025.3533111",
+  "status": "published"
+ },
+ {
+  "id": "J46",
+  "type": "journal",
+  "authors": "N. Gonzalez-Prelcic, D. Tagliaferri, M. F. Keskin, H. Wymeersch, and L. Song",
+  "title": "Six Integration Avenues for ISAC in 6G and Beyond",
+  "venue": "IEEE Vehicular Technology Magazine, vol. 20, no. 1, pp. 18–39, March 2025",
+  "year": 2025,
+  "doi": "10.1109/MVT.2025.3529403",
+  "status": "published"
+ },
+ {
+  "id": "J45",
+  "type": "journal",
+  "authors": "H. C. Yildirim, M. F. Keskin, H. Wymeersch, and F. Horlin",
+  "title": "OFDM-based JCAS under Attack: The Dual Threat of Spoofing and Jamming in WLAN Sensing",
+  "venue": "IEEE Internet of Things Journal, vol. 12, no. 10, pp. 14511–14525, 15 May, 2025",
+  "year": 2025,
+  "doi": "10.1109/JIOT.2025.3527062",
+  "status": "published"
+ },
+ {
+  "id": "J44",
+  "type": "journal",
+  "authors": "J. M. Mateos-Ramos, C. Häger, M. F. Keskin, L. L. Magoarou, and H. Wymeersch",
+  "title": "Model-Based End-to-End Learning for Multi-Target Integrated Sensing and Communication",
+  "venue": "IEEE Transactions on Wireless Communications, vol. 24, no. 3, pp. 2574–2589, March 2025",
+  "year": 2025,
+  "doi": "10.1109/TWC.2024.3522667",
+  "status": "published"
+ },
+ {
+  "id": "J43",
+  "type": "journal",
+  "authors": "H. Wymeersch, H. Chen, H. Guo, M. F. Keskin, B. M. Khorsandi, M. H. Moghaddam, A. Ramirez, K. Schindhelm, A. Stavridis, T. Svensson, and V. Yajnanarayana",
+  "title": "6G Positioning and Sensing Through the Lens of Sustainability, Inclusiveness, and Trustworthiness",
+  "venue": "IEEE Wireless Communications Magazine, vol. 32, no. 1, pp. 68–75, Feb. 2025",
+  "year": 2025,
+  "doi": "10.1109/MWC.011.2400055",
+  "status": "published"
+ },
+ {
+  "id": "J42",
+  "type": "journal",
+  "authors": "Y. Ge, M. Stark, M. F. Keskin, F. Hofmann, T. Hansen, and H. Wymeersch",
+  "title": "V2X Sidelink Positioning in FR1: Scenarios, Algorithms, and Performance Evaluation",
+  "venue": "IEEE Journal on Selected Areas in Communications, vol. 42, no. 10, pp. 2608–2624, Oct. 2024",
+  "year": 2024,
+  "doi": "10.1109/JSAC.2024.3414579",
+  "status": "published"
+ },
+ {
+  "id": "J41",
+  "type": "journal",
+  "authors": "Y. Lai, W. Yi, H. Wymeersch, M. F. Keskin, Q. Zhou, and L. Kong",
+  "title": "Joint Detection and Localization of Multiple Moving Targets in a Distributed Radar System",
+  "venue": "IEEE Sensors Journal, vol. 24, no. 17, pp. 27914–27925, 1 Sept.1, 2024",
+  "year": 2024,
+  "doi": "10.1109/JSEN.2024.3432636",
+  "status": "published"
+ },
+ {
+  "id": "J40",
+  "type": "journal",
+  "authors": "V. Koivunen, M. F. Keskin, H. Wymeersch, M. Valkama, and N. Gonzalez-Prelcic",
+  "title": "Multicarrier ISAC: Advances in Waveform Design, Signal Processing and Learning under Non-Idealities",
+  "venue": "IEEE Signal Processing Magazine, vol. 41, no. 5, pp. 17–30, Sept. 2024",
+  "year": 2024,
+  "doi": "10.1109/MSP.2024.3420492",
+  "status": "published"
+ },
+ {
+  "id": "J39",
+  "type": "journal",
+  "authors": "E. Rastorgueva-Foi, O. Kaltiokallio, Y. Ge, M. Turunen, J. Talvitie, B. Tan, M. F. Keskin, H. Wymeersch, and M. Valkama",
+  "title": "Millimeter-wave Radio SLAM: End-to-End Processing Methods and Experimental Validation",
+  "venue": "IEEE Journal on Selected Areas in Communications, vol. 42, no. 9, pp. 2550–2567, Sept. 2024",
+  "year": 2024,
+  "doi": "10.1109/JSAC.2024.3413995",
+  "status": "published"
+ },
+ {
+  "id": "J38",
+  "type": "journal",
+  "authors": "M. F. Keskin, C. Marcus, O. Eriksson, A. Alvarado, J. Widmer, and H. Wymeersch",
+  "title": "Integrated Sensing and Communications with MIMO-OTFS: ISI/ICI Exploitation and Delay-Doppler Multiplexing",
+  "venue": "IEEE Transactions on Wireless Communications, vol. 23, no. 8, pp. 10229–10246, Aug. 2024",
+  "year": 2024,
+  "doi": "10.1109/TWC.2024.3370501",
+  "status": "published"
+ },
+ {
+  "id": "J37",
+  "type": "journal",
+  "authors": "H. Chen, P. Zheng, M. F. Keskin, T. Al-Naffouri, and H. Wymeersch",
+  "title": "Multi-RIS-Enabled 3D Sidelink Positioning",
+  "venue": "IEEE Transactions on Wireless Communications, vol. 23, no. 8, pp. 8700–8716, Aug. 2024",
+  "year": 2024,
+  "doi": "10.1109/TWC.2024.3353387",
+  "status": "published"
+ },
+ {
+  "id": "J36",
+  "type": "journal",
+  "authors": "C. Ozturk, M. F. Keskin, V. Sciancalepore, H. Wymeersch, and S. Gezici",
+  "title": "RIS-aided Localization under Pixel Failures",
+  "venue": "IEEE Transactions on Wireless Communications, vol. 23, no. 8, pp. 8314–8329, Aug. 2024",
+  "year": 2024,
+  "doi": "10.1109/TWC.2023.3348421",
+  "status": "published"
+ },
+ {
+  "id": "J35",
+  "type": "journal",
+  "authors": "H. Chen, M. F. Keskin, A. Sakhnini, N. Decarli, S. Pollin, D. Dardari, and H. Wymeersch",
+  "title": "6G Localization and Sensing in the Near Field: Features, Opportunities, and Challenges",
+  "venue": "IEEE Wireless Communications Magazine, vol. 31, no. 4, pp. 260–267, August 2024",
+  "year": 2024,
+  "doi": "10.1109/MWC.011.2300359",
+  "status": "published"
+ },
+ {
+  "id": "J34",
+  "type": "journal",
+  "authors": "N. Gonzalez-Prelcic, M. F. Keskin, O. Kaltiokallio, M. Valkama, D. Dardari, X. Shen, Y. Shen, M. Bayraktar, and H. Wymeersch",
+  "title": "The Integrated Sensing and Communication Revolution for 6G: Vision, Techniques, and Applications",
+  "venue": "Proceedings of the IEEE, vol. 112, no. 7, pp. 676–723, July 2024",
+  "year": 2024,
+  "doi": "10.1109/JPROC.2024.3397609",
+  "status": "published"
+ },
+ {
+  "id": "J33",
+  "type": "journal",
+  "authors": "H. Chen, M. F. Keskin, S. R. Aghdam, H. Kim, S. Lindberg, A. Wolfgang, T. E. Abrudan, T. Eriksson, and H. Wymeersch",
+  "title": "Modeling and Analysis of OFDM-based 5G/6G Localization under Hardware Impairments",
+  "venue": "IEEE Transactions on Wireless Communications, vol. 23, no. 7, pp. 7319–7333, July 2024",
+  "year": 2024,
+  "doi": "10.1109/TWC.2023.3339523",
+  "status": "published"
+ },
+ {
+  "id": "J32",
+  "type": "journal",
+  "authors": "M. Rahal, B. Denis, M. F. Keskin, B. Uguen, and H. Wymeersch",
+  "title": "RIS-Enabled NLoS Near-Field Joint Position and Velocity Estimation under User Mobility",
+  "venue": "IEEE Journal of Selected Topics in Signal Processing, vol. 18, no. 4, pp. 633–645, May 2024",
+  "year": 2024,
+  "doi": "10.1109/JSTSP.2024.3414110",
+  "status": "published"
+ },
+ {
+  "id": "J31",
+  "type": "journal",
+  "authors": "H. Kim, H. Chen, M. F. Keskin, Y. Ge, K. Keykhosravi, G. C. Alexandropoulos, S. Kim, and H. Wymeersch",
+  "title": "RIS-Enabled and Access-Point-Free Simultaneous Radio Localization and Mapping",
+  "venue": "IEEE Transactions on Wireless Communications, vol. 23, no. 4, pp. 3344–3360, April 2024",
+  "year": 2024,
+  "doi": "10.1109/TWC.2023.3307455",
+  "status": "published"
+ },
+ {
+  "id": "J30",
+  "type": "journal",
+  "authors": "M. Rahal, B. Denis, K. Keykhosravi, M. F. Keskin, B. Uguen, G. C. Alexandropoulos, and H. Wymeersch",
+  "title": "Performance of RIS-Aided Nearfield Localization under Beams Approximation from Real Hardware Characterization",
+  "venue": "EURASIP Journal on Wireless Communications and Networking, vol. 2023, no. 1, pp. 86, 2023",
+  "year": 2023,
+  "doi": "10.1186/s13638-023-02294-9",
+  "status": "published"
+ },
+ {
+  "id": "J29",
+  "type": "journal",
+  "authors": "M. F. Keskin, H. Wymeersch, and V. Koivunen",
+  "title": "Monostatic Sensing with OFDM under Phase Noise: From Mitigation to Exploitation",
+  "venue": "IEEE Transactions on Signal Processing, vol. 71, pp. 1363–1378, 2023",
+  "year": 2023,
+  "doi": "10.1109/TSP.2023.3266976",
+  "status": "published"
+ },
+ {
+  "id": "J28",
+  "type": "journal",
+  "authors": "C. Ozturk, M. F. Keskin, H. Wymeersch, and S. Gezici",
+  "title": "RIS-aided Near-Field Localization under Phase-Dependent Amplitude Variations",
+  "venue": "IEEE Transactions on Wireless Communications, vol. 22, no. 8, pp. 5550–5566, Aug. 2023",
+  "year": 2023,
+  "doi": "10.1109/TWC.2023.3235306",
+  "status": "published"
+ },
+ {
+  "id": "J27",
+  "type": "journal",
+  "authors": "S. Rivetti, J. M. Mateos-Ramos, Y. Wu, J. Song, M. F. Keskin, V. Yajnanarayana, C. Häger, and H. Wymeersch",
+  "title": "Spatial Signal Design for Positioning via End-to-End Learning",
+  "venue": "IEEE Wireless Communications Letters, vol. 12, no. 3, pp. 525–529, March 2023",
+  "year": 2023,
+  "doi": "10.1109/LWC.2022.3233475",
+  "status": "published"
+ },
+ {
+  "id": "J26",
+  "type": "journal",
+  "authors": "A. Behravan, V. Yajnanarayana, M. F. Keskin, H. Chen, D. Shrestha, T. E. Abrudan, T. Svensson, K. Schindhelm, A. Wolfgang, S. Lindberg, and H. Wymeersch",
+  "title": "Positioning and Sensing in 6G: Gaps, Challenges and Opportunities",
+  "venue": "IEEE Vehicular Technology Magazine, vol. 18, no. 1, pp. 40–48, March 2023",
+  "year": 2023,
+  "doi": "10.1109/MVT.2022.3219999",
+  "status": "published"
+ },
+ {
+  "id": "J25",
+  "type": "journal",
+  "authors": "K. Keykhosravi, M. F. Keskin, G. Seco-Granados, P. Popovski, and H. Wymeersch",
+  "title": "RIS-Enabled SISO Localization under User Mobility and Spatial-Wideband Effects",
+  "venue": "IEEE Journal of Selected Topics in Signal Processing, vol. 16, no. 5, pp. 1125–1140, Aug. 2022",
+  "year": 2022,
+  "doi": "10.1109/JSTSP.2022.3175036",
+  "status": "published"
+ },
+ {
+  "id": "J24",
+  "type": "journal",
+  "authors": "A. Fascista, M. F. Keskin, A. Coluccia, H. Wymeersch, and G. Seco-Granados",
+  "title": "RIS-aided Joint Localization and Synchronization with a Single-Antenna Receiver: Beamforming Design and Low-Complexity Estimation",
+  "venue": "IEEE Journal of Selected Topics in Signal Processing, vol. 16, no. 5, pp. 1141–1156, Aug. 2022",
+  "year": 2022,
+  "doi": "10.1109/JSTSP.2022.3177925",
+  "status": "published"
+ },
+ {
+  "id": "J23",
+  "type": "journal",
+  "authors": "M. F. Keskin, I. C. Sezgin, H. Bao, H. Wymeersch, and C. Fager",
+  "title": "Localization with Distributed MIMO Using a High-Speed Sigma-Delta-over-Fiber Testbed",
+  "venue": "IEEE Microwave and Wireless Components Letters, vol. 32, no. 7, pp. 923–926, July 2022",
+  "year": 2022,
+  "doi": "10.1109/LMWC.2022.3157144",
+  "status": "published"
+ },
+ {
+  "id": "J22",
+  "type": "journal",
+  "authors": "M. F. Keskin, F. Jiang, F. Munier, G. Seco-Granados, and H. Wymeersch",
+  "title": "Optimal Spatial Signal Design for mmWave Positioning under Imperfect Synchronization",
+  "venue": "IEEE Transactions on Vehicular Technology, vol. 71, no. 5, pp. 5558–5563, May 2022",
+  "year": 2022,
+  "doi": "10.1109/TVT.2022.3149974",
+  "status": "published"
+ },
+ {
+  "id": "J21",
+  "type": "journal",
+  "authors": "C. B. Barneto, E. Rastorgueva-Foi, M. F. Keskin, T. Riihonen, M. Turunen, J. Talvitie, H. Wymeersch, and M. Valkama",
+  "title": "Millimeter-wave Mobile Sensing and Environment Mapping: Models, Algorithms and Validation",
+  "venue": "IEEE Transactions on Vehicular Technology, vol. 71, no. 4, pp. 3900–3916, April 2022",
+  "year": 2022,
+  "doi": "10.1109/TVT.2022.3146003",
+  "status": "published"
+ },
+ {
+  "id": "J20",
+  "type": "journal",
+  "authors": "S. Bartoletti, H. Wymeersch, T. Mach, O. Brunnegård, D. Giustiniano, P. Hammarberg, M. F. Keskin, J. O. Lacruz, S. M. Razavi, J. Rönnblom, F. Tufvesson, J. Widmer, and N. B. Melazzi",
+  "title": "Positioning and Sensing for Vehicular Safety Applications in 5G and Beyond",
+  "venue": "IEEE Communications Magazine, vol. 59, no. 11, pp. 15–21, Dec. 2021",
+  "year": 2021,
+  "doi": "10.1109/MCOM.011.2100339",
+  "status": "published"
+ },
+ {
+  "id": "J19",
+  "type": "journal",
+  "authors": "B. Peng, M. F. Keskin, B. A. Kulcsar, and H. Wymeersch",
+  "title": "Connected Autonomous Vehicles for Improving Mixed Traffic Efficiency in Unsignalized Intersections with Deep Reinforcement Learning",
+  "venue": "Communications in Transportation Research, vol. 1, Dec. 2021",
+  "year": 2021,
+  "doi": "10.1016/j.commtr.2021.100017",
+  "status": "published"
+ },
+ {
+  "id": "J18",
+  "type": "journal",
+  "authors": "J. Larsson, M. F. Keskin, B. Peng, B. A. Kulcsar, and H. Wymeersch",
+  "title": "Pro-social Control of Connected Automated Vehicles in Mixed-Autonomy Multi-Lane Highway Traffic",
+  "venue": "Communications in Transportation Research, vol. 1, Dec. 2021",
+  "year": 2021,
+  "doi": "10.1016/j.commtr.2021.100019",
+  "status": "published"
+ },
+ {
+  "id": "J17",
+  "type": "journal",
+  "authors": "M. F. Keskin, H. Wymeersch, and V. Koivunen",
+  "title": "MIMO-OFDM Joint Radar-Communications: Is ICI Friend or Foe?",
+  "venue": "IEEE Journal of Selected Topics in Signal Processing, vol. 15, no. 6, pp. 1393–1408, Nov. 2021",
+  "year": 2021,
+  "doi": "10.1109/JSTSP.2021.3109431",
+  "status": "published"
+ },
+ {
+  "id": "J16",
+  "type": "journal",
+  "authors": "K. Keykhosravi, M. F. Keskin, S. Dwivedi, G. Seco-Granados, and H. Wymeersch",
+  "title": "Semi-Passive 3D Positioning of Multiple RIS-Enabled Users",
+  "venue": "IEEE Transactions on Vehicular Technology, vol. 70, no. 10, pp. 11073–11077, Oct. 2021",
+  "year": 2021,
+  "doi": "10.1109/TVT.2021.3109786",
+  "status": "published"
+ },
+ {
+  "id": "J15",
+  "type": "journal",
+  "authors": "M. F. Keskin, V. Koivunen, and H. Wymeersch",
+  "title": "Limited Feedforward Waveform Design for OFDM Dual-Functional Radar-Communications",
+  "venue": "IEEE Transactions on Signal Processing, vol. 69, pp. 2955–2970, 2021",
+  "year": 2021,
+  "doi": "10.1109/TSP.2021.3076894",
+  "status": "published"
+ },
+ {
+  "id": "J14",
+  "type": "journal",
+  "authors": "C. Aydogdu, M. F. Keskin, N. Garcia, H. Wymeersch, and D. W. Bliss",
+  "title": "RadChat: Spectrum Sharing for Automotive Radar Interference Mitigation",
+  "venue": "IEEE Transactions on Intelligent Transportation Systems, vol. 22, no. 1, pp. 416–429, Jan. 2021",
+  "year": 2021,
+  "doi": "10.1109/TITS.2019.2959881",
+  "status": "published"
+ },
+ {
+  "id": "J13",
+  "type": "journal",
+  "authors": "O. Yazar, M. F. Keskin, and S. Gezici",
+  "title": "Power Efficient Positioning for Visible Light Systems via Chance Constrained Optimization",
+  "venue": "IEEE Transactions on Aerospace and Electronic Systems, vol. 56, no. 5, pp. 4124–4131, Oct. 2020",
+  "year": 2020,
+  "doi": "10.1109/TAES.2020.2982304",
+  "status": "published"
+ },
+ {
+  "id": "J12",
+  "type": "journal",
+  "authors": "C. Aydogdu, M. F. Keskin, G. K. Carvajal, O. Eriksson, H. Hellsten, H. Herbertsson, E. Nilsson, M. Rydström, K. Vanäs, and H. Wymeersch",
+  "title": "Radar Interference Mitigation for Automated Driving: Exploring Proactive Strategies",
+  "venue": "IEEE Signal Processing Magazine, vol. 37, no. 4, pp. 72–84, Jul. 2020",
+  "year": 2020,
+  "doi": "10.1109/MSP.2020.2969319",
+  "status": "published"
+ },
+ {
+  "id": "J11",
+  "type": "journal",
+  "authors": "M. F. Keskin, C. Ozturk, S. Bayram, and S. Gezici",
+  "title": "Jamming Strategies in Wireless Source Localization Systems",
+  "venue": "IEEE Wireless Communications Letters, vol. 8, no. 4, pp. 1141–1145, Aug. 2019",
+  "year": 2019,
+  "doi": "10.1109/LWC.2019.2909029",
+  "status": "published"
+ },
+ {
+  "id": "J10",
+  "type": "journal",
+  "authors": "M. F. Keskin, A. D. Sezer, and S. Gezici",
+  "title": "Optimal and Robust Power Allocation for Visible Light Positioning Systems under Illumination Constraints",
+  "venue": "IEEE Transactions on Communications, vol. 67, no. 1, pp. 527–542, Jan. 2019",
+  "year": 2019,
+  "doi": "10.1109/TCOMM.2018.2866849",
+  "status": "published"
+ },
+ {
+  "id": "J9",
+  "type": "journal",
+  "authors": "M. F. Keskin, O. Erdem, and S. Gezici",
+  "title": "Cooperative Localization in Hybrid Infrared/Visible Light Networks: Theoretical Limits and Distributed Algorithms",
+  "venue": "IEEE Transactions on Signal and Information Processing over Networks, vol. 5, no. 1, pp. 181–197, March 2019",
+  "year": 2019,
+  "doi": "10.1109/TSIPN.2018.2866344",
+  "status": "published"
+ },
+ {
+  "id": "J8",
+  "type": "journal",
+  "authors": "M. F. Keskin, A. D. Sezer, and S. Gezici",
+  "title": "Localization via Visible Light Systems",
+  "venue": "Proceedings of the IEEE, vol. 106, no. 6, pp. 1063–1088, June 2018 (invited)",
+  "year": 2018,
+  "doi": "10.1109/JPROC.2018.2823500",
+  "status": "published"
+ },
+ {
+  "id": "J7",
+  "type": "journal",
+  "authors": "M. F. Keskin, S. Gezici, and O. Arikan",
+  "title": "Direct and Two-Step Positioning in Visible Light Systems",
+  "venue": "IEEE Transactions on Communications, vol. 66, no. 1, pp. 239–254, Jan. 2018",
+  "year": 2018,
+  "doi": "10.1109/TCOMM.2017.2757936",
+  "status": "published"
+ },
+ {
+  "id": "J6",
+  "type": "journal",
+  "authors": "S. Bayram, M. F. Keskin, S. Gezici, and O. Arikan",
+  "title": "Optimal Power Allocation for Jammer Nodes in Wireless Localization Systems",
+  "venue": "IEEE Transactions on Signal Processing, vol. 65, no. 24, pp. 6489–6504, Dec. 2017",
+  "year": 2017,
+  "doi": "10.1109/TSP.2017.2757912",
+  "status": "published"
+ },
+ {
+  "id": "J5",
+  "type": "journal",
+  "authors": "M. F. Keskin, E. Gonendik, and S. Gezici",
+  "title": "Improved Lower Bounds for Ranging in Synchronous Visible Light Positioning Systems",
+  "venue": "IEEE/OSA Journal of Lightwave Technology, vol. 34, no. 23, pp. 5496–5504, Dec. 2016",
+  "year": 2016,
+  "doi": "10.1109/JLT.2016.2620518",
+  "status": "published"
+ },
+ {
+  "id": "J4",
+  "type": "journal",
+  "authors": "M. F. Keskin, M. N. Kurt, M. E. Tutay, S. Gezici, and O. Arikan",
+  "title": "Maximization of Average Number of Correctly Received Symbols over Multiple Channels in the Presence of Idle Periods",
+  "venue": "Digital Signal Processing, vol. 54, pp. 95–118, July 2016",
+  "year": 2016,
+  "doi": "10.1016/j.dsp.2016.03.009",
+  "status": "published"
+ },
+ {
+  "id": "J3",
+  "type": "journal",
+  "authors": "M. F. Keskin and S. Gezici",
+  "title": "Comparative Theoretical Analysis of Distance Estimation in Visible Light Positioning Systems",
+  "venue": "IEEE/OSA Journal of Lightwave Technology, vol. 34, no. 3, pp. 854–865, Feb. 2016",
+  "year": 2016,
+  "doi": "10.1109/JLT.2015.2504130",
+  "status": "published"
+ },
+ {
+  "id": "J2",
+  "type": "journal",
+  "authors": "F. Keskin, A. Suhre, K. Kose, T. Ersahin, A. E. Cetin, and R. Cetin-Atalay",
+  "title": "Image Classification of Human Carcinoma Cells Using Complex Wavelet-Based Covariance Descriptors",
+  "venue": "PLoS ONE, vol. 8, no. 1, p. e52807, 2013",
+  "year": 2013,
+  "doi": "10.1371/journal.pone.0052807",
+  "status": "published"
+ },
+ {
+  "id": "J1",
+  "type": "journal",
+  "authors": "A. Yazar, F. Keskin, B. U. Toreyin, and A. E. Cetin",
+  "title": "Fall Detection Using Single-Tree Complex Wavelet Transform",
+  "venue": "Pattern Recognition Letters, vol. 34, no. 15, pp. 1945–1952, 2013",
+  "year": 2013,
+  "doi": "10.1016/j.patrec.2012.12.010",
+  "status": "published"
+ },
+ {
+  "id": "C71",
+  "type": "conference",
+  "authors": "X. Zhang, O. Kaltiokallio, Y. Ge, M. F. Keskin, H. Wymeersch, and M. Valkama",
+  "title": "Analysis of Incidence Point Association Mismatch in Double-Bounce Snapshot Radio SLAM",
+  "venue": "IEEE JC&S 2027",
+  "year": 2027,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C70",
+  "type": "conference",
+  "authors": "L. Bai, S. Saleh, M. F. Keskin, and H. Wymeersch",
+  "title": "Digital-Twin-Aided Bistatic Doppler-Aware NLOS Exploitation for LEO Positioning",
+  "venue": "GLOBECOM 2026 Workshops",
+  "year": 2026,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C69",
+  "type": "conference",
+  "authors": "L. P. Rodriguez, M. F. Keskin, A. Pourafzal, J. A. Lopez-Salcedo, G. Seco-Granados, and H. Wymeersch",
+  "title": "Hybrid Monostatic and Bistatic Sensing for Target Localization in OFDM Systems under Phase Noise",
+  "venue": "GLOBECOM 2026 Workshops",
+  "year": 2026,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C68",
+  "type": "conference",
+  "authors": "Y. Zhang, G. Pan, M. F. Keskin, C. D’Andrea, S. Buzzi, H. Wymeersch",
+  "title": "Localization in Multi-Panel Massive MIMO With Clock Asynchronism: A Unified Approach",
+  "venue": "GLOBECOM 2026 Workshops",
+  "year": 2026,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C67",
+  "type": "conference",
+  "authors": "S. Karadag, M. F. Keskin, N. Amani, N. Lyamin, A. Wyholt, and H. Wymeersch",
+  "title": "Phase-Coherent Doppler-Only Sensing for D-MIMO ISAC",
+  "venue": "SPAWC 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C66",
+  "type": "conference",
+  "authors": "M. F. Keskin, K. Han, H. Wymeersch, and C. Masouros",
+  "title": "Exploiting Phase Noise for Sensing Privacy in ISAC Systems",
+  "venue": "IEEE ISAC 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C65",
+  "type": "conference",
+  "authors": "M. M. Mojahedian, M. F. Keskin, F. Liu, V. Koivunen, and H. Wymeersch",
+  "title": "Successive Multi-Target Detection in OFDM ISAC Systems Under Phase Noise",
+  "venue": "IEEE ISAC 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C64",
+  "type": "conference",
+  "authors": "A. Pourafzal, N. J. Myers, D. Tagliaferri, M. F. Keskin, and H. Wymeersch",
+  "title": "Sub-Nyquist Affine Antenna Switching for Low-Complexity Angle-Doppler Estimation",
+  "venue": "IEEE ISAC 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C63",
+  "type": "conference",
+  "authors": "L. Micaletto, A. Coluccia, A. Fascista, M. F. Keskin, G. Seco-Granados, and H. Wymeersch",
+  "title": "Multibeam Integrated Sensing and Communication with Background Subtraction in Cluttered Environments",
+  "venue": "EUSIPCO 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C62",
+  "type": "conference",
+  "authors": "L. Bai, S. Saleh, H. Zheng, M. F. Keskin, M. Atia, H. Yanikomeroglu, and H. Wymeersch",
+  "title": "Unified Evaluation of Positioning Measurements in LEO-HAPS-BS Networks Under Doppler Effects",
+  "venue": "EuCNC 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C61",
+  "type": "conference",
+  "authors": "A. Fadakar, Y. Zhang, H. Chen, M. F. Keskin, H. Wymeersch, and A. F. Molisch",
+  "title": "Near-Field Localization via Reconfigurable Antennas",
+  "venue": "ICC 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C60",
+  "type": "conference",
+  "authors": "M. Marchese, M. F. Keskin, H. Wymeersch, and P. Savazzi",
+  "title": "6G OFDM Communications with High Mobility Transceivers and Scatterers via Angle-Domain Processing and Deep Learning",
+  "venue": "ICC 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C59",
+  "type": "conference",
+  "authors": "F. Ayten, M. F. Keskin, A. Jain, M. C. Ilter, O. Kaltiokallio, J. Talvitie, E. S. Lohan, and M. Valkama",
+  "title": "Phase-Only Positioning in Distributed MIMO: AP Selection using Deep Learning",
+  "venue": "ICASSP 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C58",
+  "type": "conference",
+  "authors": "L. Pallares-Rodriguez, A. Coluccia, A. Fascista, M. F. Keskin, H. Wymeersch, J. A. Lopez-Salcedo, G. Seco-Granados",
+  "title": "Optimal Placement of Movable Antennas for Angle-of-Departure Estimation Under User Location Uncertainty",
+  "venue": "ICASSP 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C57",
+  "type": "conference",
+  "authors": "T. Zemen, M. F. Keskin, M. Rahal, T. Wilding, H. Radpour, M. Hofer, B. Denis, and H. Wymeersch",
+  "title": "RIS Near Field Position and Velocity Estimation using a Validated Propagation Model",
+  "venue": "EuCAP 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C56",
+  "type": "conference",
+  "authors": "M. K. Ercan, A. Pourafzal, M. F. Keskin, S. Gezici, and H. Wymeersch",
+  "title": "Pilot Distortion Design for ToA Obfuscation in Uplink OFDM Communication",
+  "venue": "WCNC 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C55",
+  "type": "conference",
+  "authors": "V. Tentu, H. Wymeersch, M. F. Keskin, S. Dey, and T. Svensson",
+  "title": "Phase-Coherent D-MIMO ISAC: Multi-Target Estimation and Spectral Efficiency Trade-Offs",
+  "venue": "JC&S 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C54",
+  "type": "conference",
+  "authors": "N. Vukmirovic, M. Eric, H. Wymeersch, M. F. Keskin, Y. Ge, and P. Djuric",
+  "title": "Deployment Optimization for Uplink Phase-Coherent Localization",
+  "venue": "JC&S 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C53",
+  "type": "conference",
+  "authors": "M. Marchese, M. F. Keskin, P. Savazzi, and H. Wymeersch",
+  "title": "Monostatic ISAC Without Full Buffers: Revisiting Spatial Trade-Offs Under Bursty Traffic",
+  "venue": "JC&S 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C52",
+  "type": "conference",
+  "authors": "G. Pan, Z. Li, A. Özçelikkale, C. Häger, M. F. Keskin, and H. Wymeersch",
+  "title": "Rate-Limited Closed-Loop Distributed ISAC Systems: An Autoencoder Approach",
+  "venue": "IEEE GLOBECOM Workshops 2025",
+  "year": 2025,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C51",
+  "type": "conference",
+  "authors": "Y. Zhang, G. Pan, M. F. Keskin, O. Kaltiokallio, M. Valkama, and H. Wymeersch",
+  "title": "UNILoc: Unified Localization Combining Model-Based Geometry and Unsupervised Learning",
+  "venue": "IEEE GLOBECOM 2025",
+  "year": 2025,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C50",
+  "type": "conference",
+  "authors": "Y. Ge, M. F. Keskin, H. Chen, O. Kaltiokallio, M. Li, M. Valkama, C. Masouros, H. Wymeersch",
+  "title": "Pilot-Based End-to-End Radio Positioning and Mapping for ISAC: Beyond Point-Based Landmarks",
+  "venue": "IEEE GLOBECOM 2025",
+  "year": 2025,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C49",
+  "type": "conference",
+  "authors": "M. F. Keskin, S. Mura, M. Mizmizi, D. Tagliaferri, and H. Wymeersch",
+  "title": "Bridging the Gap via Data-Aided Sensing: Can Bistatic ISAC Converge to Genie Performance?",
+  "venue": "IEEE Radar Conference 2025",
+  "year": 2025,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C48",
+  "type": "conference",
+  "authors": "H. Huang, A. Pourafzal, H. Chen, M. F. Keskin, M. Li, Y. Ge, F. Tufvesson, H. Wymeersch, and X. Cai",
+  "title": "Joint Near-Field Sensing and Visibility Region Detection with Extremely Large Aperture Arrays",
+  "venue": "EUSIPCO 2025",
+  "year": 2025,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C47",
+  "type": "conference",
+  "authors": "S. Dey, M. F. Keskin, D. Tagliaferri, G. Seco-Granados, and H. Wymeersch",
+  "title": "Joint Localization and Synchronization in Downlink Distributed MIMO",
+  "venue": "EUSIPCO 2025",
+  "year": 2025,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C46",
+  "type": "conference",
+  "authors": "A. Pourafzal, H. Huang, V. Pettersson, M. F. Keskin, and H. Wymeersch",
+  "title": "FLEX: Low-Complexity 5D Beamspace Channel Estimation for mmWave MIMO-OFDM",
+  "venue": "EUSIPCO 2025",
+  "year": 2025,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C45",
+  "type": "conference",
+  "authors": "M. C. Ilter, M. F. Keskin, J. M. Mateos-Ramos, C. Häger, M. Valkama, and H. Wymeersch",
+  "title": "End-to-End Learning for RIS Profile Design and Channel Parameter Estimation under Pixel Failures",
+  "venue": "IEEE VTC 2025 Spring",
+  "year": 2025,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C44",
+  "type": "conference",
+  "authors": "J. M. Mateos-Ramos, C. Häger, M. F. Keskin, L. L. Magoarou, and H. Wymeersch",
+  "title": "Unsupervised Learning for Gain-Phase Impairment Calibration in ISAC Systems",
+  "venue": "IEEE ICASSP 2025",
+  "year": 2025,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C43",
+  "type": "conference",
+  "authors": "V. Pettersson, M. F. Keskin, C. Marcus, and H. Wymeersch",
+  "title": "Optimized Vehicular Antenna Placement for Phase-Coherent Positioning",
+  "venue": "IEEE ICC 2025",
+  "year": 2025,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C42",
+  "type": "conference",
+  "authors": "Y. Wu, M. F. Keskin, U. Gustavsson, G. Seco-Granados, E. G. Larsson, and H. Wymeersch",
+  "title": "Location and Map-Assisted Wideband Phase and Time Calibration Between Distributed Antennas",
+  "venue": "IEEE Globecom Workshops 2024",
+  "year": 2024,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C41",
+  "type": "conference",
+  "authors": "S. Saleh, M. F. Keskin, B. Priyanto, M. Beale, P. Zheng, T. Y. Al-Naffouri, G. Seco-Granados, and H. Wymeersch",
+  "title": "6G RIS-aided Single-LEO Localization with Slow and Fast Doppler Effects",
+  "venue": "IEEE Globecom Workshops 2024",
+  "year": 2024,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C40",
+  "type": "conference",
+  "authors": "Y. Ge, M. Stark, M. F. Keskin, H. Chen, G. Jornod, T. Hansen, F. Hofmann, and H. Wymeersch",
+  "title": "V2X Sidelink Positioning in FR1: From Ray-Tracing and Channel Estimation to Bayesian Tracking",
+  "venue": "IEEE Globecom 2024",
+  "year": 2024,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C39",
+  "type": "conference",
+  "authors": "B. Sun, M. F. Keskin, M. Rahal, H. Chen, J. Talvitie, H. Wymeersch, and M. Valkama",
+  "title": "Near-field RIS-aided Localization Under Channel Non-Stationarity: A Mismatched Model Approach",
+  "venue": "IEEE SPAWC 2024",
+  "year": 2024,
+  "doi": "10.1109/SPAWC60668.2024.10694423",
+  "status": "published"
+ },
+ {
+  "id": "C38",
+  "type": "conference",
+  "authors": "H. C. Yildirim, M. F. Keskin, H. Wymeersch, and F. Horlin",
+  "title": "Deceptive Jamming in WLAN Sensing",
+  "venue": "IEEE Radar Conference 2024",
+  "year": 2024,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C37",
+  "type": "conference",
+  "authors": "A. Ramos, M. F. Keskin, H. Wymeersch, S. Inca, and J. F. Monserrat",
+  "title": "Enhancing Sensing-Assisted Communications in Cluttered Indoor Environments through Background Subtraction",
+  "venue": "IEEE WCNC 2024",
+  "year": 2024,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C36",
+  "type": "conference",
+  "authors": "M. K. Ercan, M. F. Keskin, S. Gezici, and H. Wymeersch",
+  "title": "RIS-Aided NLoS Monostatic Sensing under Mobility and Angle-Doppler Coupling",
+  "venue": "IEEE WCNC 2024",
+  "year": 2024,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C35",
+  "type": "conference",
+  "authors": "J. M. Mateos-Ramos, B. Chatelier, C. Häger, M. F. Keskin, L. L. Magoarou, and H. Wymeersch",
+  "title": "Semi-Supervised End-to-End Learning for Integrated Sensing and Communications",
+  "venue": "IEEE ICMLCN 2024",
+  "year": 2024,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C34",
+  "type": "conference",
+  "authors": "Y. Lai, M. F. Keskin, H. Wymeersch, L. Venturino, W. Yi, and L. Kong",
+  "title": "Subspace-Based Detection in OFDM ISAC Systems Under Different Constellations",
+  "venue": "ICASSP 2024",
+  "year": 2024,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C33",
+  "type": "conference",
+  "authors": "A. Fascista, B. Deutschmann, M. F. Keskin, T. Wilding, A. Coluccia, K. Witrisal, E. Leitinger, G. Seco-Granados, and H. Wymeersch",
+  "title": "Uplink Joint Positioning and Synchronization in Cell-Free Deployments with Radio Stripes",
+  "venue": "IEEE ICC 2023 Workshops, Workshop on Near-field Localization and Communication for 6G",
+  "year": 2023,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C32",
+  "type": "conference",
+  "authors": "M. F. Keskin, A. Fascista, F. Jiang, A. Coluccia, G. Seco-Granados, and H. Wymeersch",
+  "title": "ESPRIT-Oriented Precoder Design for mmWave Channel Estimation",
+  "venue": "IEEE ICC Workshops 2023, Workshop on Integrated Sensing and Communication",
+  "year": 2023,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C31",
+  "type": "conference",
+  "authors": "J. M. Mateos-Ramos, C. Häger, M. F. Keskin, L. L. Magoarou, and H. Wymeersch",
+  "title": "Low-Complexity Model-Driven Learning for Integrated Sensing and Communication",
+  "venue": "IEEE ICC 2023",
+  "year": 2023,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C30",
+  "type": "conference",
+  "authors": "M. F. Keskin, C. Marcus, O. Eriksson, H. Wymeersch, and V. Koivunen",
+  "title": "On the Impact of Phase Noise on Monostatic Sensing in OFDM ISAC Systems",
+  "venue": "IEEE Radar Conference 2023",
+  "year": 2023,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C29",
+  "type": "conference",
+  "authors": "Y. Ge, M. Stark, M. F. Keskin, F. Hofmann, T. Hansen, and H. Wymeersch",
+  "title": "Analysis of V2X Sidelink Positioning in Sub-6 GHz",
+  "venue": "3rd IEEE International Symposium on Joint Communications & Sensing, 2023",
+  "year": 2023,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C28",
+  "type": "conference",
+  "authors": "M. Rahal, B. Denis, K. Keykhosravi, M. F. Keskin, B. Uguen, and H. Wymeersch",
+  "title": "Constrained RIS Phase Profile Optimization and Time Sharing for Near-field Localization",
+  "venue": "IEEE VTC 2022, Workshop on Localization and Sensing with Intelligent Surfaces for 6G Networks",
+  "year": 2022,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C27",
+  "type": "conference",
+  "authors": "H. Chen, A. Elzanaty, R. Ghazalian, M. F. Keskin, R. Jantti, and H. Wymeersch",
+  "title": "Channel Model Mismatch Analysis for XL-MIMO Systems from a Localization Perspective",
+  "venue": "IEEE Global Communications Conference (GLOBECOM), 2022",
+  "year": 2022,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C26",
+  "type": "conference",
+  "authors": "H. Wymeersch, A. Pärssinen, T. E. Abrudan, A. Wolfgang, K. Haneda, M. Sarajlic, M. E. Leinonen, M. F. Keskin, H. Chen, S. Lindberg, P. Kyösti, T. Svensson, and X. Yang",
+  "title": "6G Radio Requirements to Support Integrated Communication, Localization, and Sensing",
+  "venue": "2022 Joint European Conference on Networks and Communications & 6G Summit (EuCNC/6G Summit)",
+  "year": 2022,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C25",
+  "type": "conference",
+  "authors": "H. Chen, S. R. Aghdam, M. F. Keskin, Y. Wu, S. Lindberg, A. Wolfgang, U. Gustavsson, T. Eriksson, and H. Wymeersch",
+  "title": "MCRB-based Performance Analysis of 6G Localization under Hardware Impairments",
+  "venue": "IEEE ICC 2022, Workshop on Synergies of communication, localization, and sensing towards 6G",
+  "year": 2022,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C24",
+  "type": "conference",
+  "authors": "M. Rahal, B. Denis, K. Keykhosravi, M. F. Keskin, B. Uguen, G. C. Alexandropoulos, and H. Wymeersch",
+  "title": "Arbitrary Beam Pattern Approximation via RISs with Measured Element Responses",
+  "venue": "2022 Joint European Conference on Networks and Communications & 6G Summit (EuCNC/6G Summit)",
+  "year": 2022,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C23",
+  "type": "conference",
+  "authors": "J. M. Mateos-Ramos, J. Song, Y. Wu, C. Häger, M. F. Keskin, V. Yajnanarayana, and H. Wymeersch",
+  "title": "End-to-End Learning for Integrated Sensing and Communication",
+  "venue": "IEEE ICC 2022",
+  "year": 2022,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C22",
+  "type": "conference",
+  "authors": "C. Ozturk, M. F. Keskin, H. Wymeersch, and S. Gezici",
+  "title": "On the Impact of Hardware Impairments on RIS-aided Localization",
+  "venue": "IEEE ICC 2022",
+  "year": 2022,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C21",
+  "type": "conference",
+  "authors": "H. Wymeersch, D. Shrestha, C. M. de Lima, V. Yajnanarayana, B. Richerzhagen, M. F. Keskin, K. Schindhelm, A. Ramirez, A. Wolfgang, M. F. de Guzman, K. Haneda, T. Svensson, R. Baldemair, and S. Parkvall",
+  "title": "Integration of Communication and Sensing in 6G: a Joint Industrial and Academic Perspective",
+  "venue": "IEEE PIMRC 2021",
+  "year": 2021,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C20",
+  "type": "conference",
+  "authors": "J. Talvitie, O. Kaltiokallio, E. Rastorgueva-Foi, C. B. Barneto, M. F. Keskin, H. Wymeersch, and M. Valkama",
+  "title": "Indoor Mapping with a Mobile Radar Using an EK-PHD Filter",
+  "venue": "IEEE PIMRC 2021",
+  "year": 2021,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C19",
+  "type": "conference",
+  "authors": "M. F. Keskin, H. Wymeersch, and A. Alvarado",
+  "title": "Radar Sensing with OTFS: Embracing ISI and ICI to Surpass the Ambiguity Barrier",
+  "venue": "IEEE ICC 2021, Workshop on OTFS for 6G and Future High-Mobility Communications",
+  "year": 2021,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C18",
+  "type": "conference",
+  "authors": "C. Aydogdu, M. F. Keskin, G. K. Carvajal, O. Eriksson, H. Hellsten, H. Herbertsson, E. Nilsson, M. Rydström, K. Vanäs, M. Mete, P. Sandrup and H. Wymeersch",
+  "title": "Radar Interference Mitigation through Active Coordination",
+  "venue": "IEEE RadarConf 2021",
+  "year": 2021,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C17",
+  "type": "conference",
+  "authors": "M. F. Keskin, H. Wymeersch and V. Koivunen",
+  "title": "ICI-Aware Parameter Estimation for MIMO-OFDM Radar via APES Spatial Filtering",
+  "venue": "IEEE ICASSP 2021",
+  "year": 2021,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C16",
+  "type": "conference",
+  "authors": "Z. Abu-Shaban, K. Keykhosravi, M. F. Keskin, G. C. Alexandropoulos, G. Seco-Granados and H. Wymeersch",
+  "title": "Near-field Localization with a Reconfigurable Intelligent Surface Acting as Lens",
+  "venue": "IEEE ICC 2021",
+  "year": 2021,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C15",
+  "type": "conference",
+  "authors": "K. Keykhosravi, M. F. Keskin, G. Seco-Granados and H. Wymeersch",
+  "title": "SISO RIS-Enabled Joint 3D Downlink Localization and Synchronization",
+  "venue": "IEEE ICC 2021",
+  "year": 2021,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C14",
+  "type": "conference",
+  "authors": "G. K. Carvajal, M. F. Keskin, C. Aydogdu, O. Eriksson, H. Herbertsson, H. Hellsten, E. Nilsson, M. Rydström, K. Vanäs, and H. Wymeersch",
+  "title": "Comparison of Automotive FMCW and OFDM Radar Under Interference",
+  "venue": "IEEE RadarConf 2020",
+  "year": 2020,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C13",
+  "type": "conference",
+  "authors": "M. F. Keskin, R. F. Tigrek, C. Aydogdu, F. Lampel, H. Wymeersch, A. Alvarado, and F. M. J. Willems",
+  "title": "Peak Sidelobe Level Based Waveform Optimization for OFDM Joint Radar-Communications",
+  "venue": "17th European Radar Conference (EuRAD), Utrecht, Netherlands, September 16–18, 2020",
+  "year": 2020,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C12",
+  "type": "conference",
+  "authors": "C. Aydogdu, M. F. Keskin, and H. Wymeersch",
+  "title": "Automotive Radar Interference Mitigation via Multi-Hop Cooperative Radar Communications",
+  "venue": "17th European Radar Conference (EuRAD), Utrecht, Netherlands, September 16–18, 2020",
+  "year": 2020,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C11",
+  "type": "conference",
+  "authors": "M. F. Keskin, B. Peng, B. A. Kulcsar, and H. Wymeersch",
+  "title": "Altruistic Control of Connected Automated Vehicles in Mixed-Autonomy Multi-Lane Highway Traffic",
+  "venue": "21st IFAC World Congress, Berlin, Germany, July 12–17, 2020",
+  "year": 2020,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C10",
+  "type": "conference",
+  "authors": "M. F. Keskin, C. Aydogdu, and H. Wymeersch",
+  "title": "Stepped-Carrier OFDM V2V Resource Allocation for Sensing and Communication Convergence",
+  "venue": "14th European Conference on Antennas and Propagation (EuCAP), Copenhagen, Denmark, March 15–20, 2020",
+  "year": 2020,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C9",
+  "type": "conference",
+  "authors": "O. Erdem, M. F. Keskin, and S. Gezici",
+  "title": "Effects of Cooperation on Visible Light Positioning",
+  "venue": "IEEE International Black Sea Conference on Communications and Networking (BlackSeaCom), Istanbul, Turkey, June 5–8, 2017",
+  "year": 2017,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C8",
+  "type": "conference",
+  "authors": "M. F. Keskin, S. Gezici, and O. Arikan",
+  "title": "Direct Positioning in Synchronous and Asynchronous Visible Light Systems",
+  "venue": "IEEE International Black Sea Conference on Communications and Networking (BlackSeaCom), Istanbul, Turkey, June 5–8, 2017",
+  "year": 2017,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C7",
+  "type": "conference",
+  "authors": "M. F. Keskin, M. N. Kurt, M. E. Tutay, S. Gezici, and O. Arikan",
+  "title": "Maximization of Correct Decision Probability via Channel Switching over Rayleigh Fading Channels",
+  "venue": "IEEE Wireless Communications and Networking Conference (WCNC), pp. 1681-1686, Doha, Qatar, April 3–6, 2016",
+  "year": 2016,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C6",
+  "type": "conference",
+  "authors": "H. Ergezer, M. F. Keskin, and O. Gunay",
+  "title": "Hardware-In-the-Loop Radar Test Simulator",
+  "venue": "4th International Conference on Simulation and Modeling Methodologies, Technologies And Applications (SIMULTECH), pp. 666–673, Vienna, Austria, Aug. 28–30, 2014",
+  "year": 2014,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C5",
+  "type": "conference",
+  "authors": "A. Suhre, F. Keskin, T. Ersahin, R. Cetin-Atalay, R. Ansari, and A. E. Cetin",
+  "title": "A Multiplication-Free Framework for Signal Processing and Applications in Biomedical Image Analysis",
+  "venue": "38th IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), pp. 1123–1127, Vancouver, Canada, May 26–31, 2013",
+  "year": 2013,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C4",
+  "type": "conference",
+  "authors": "F. Keskin, A. E. Cetin, T. Ersahin, and R. Cetin-Atalay",
+  "title": "Microscopic Image Classification via CWT-based Covariance Descriptors using Kullback-Leibler Distance",
+  "venue": "45th IEEE International Symposium on Circuits and Systems (ISCAS), pp. 2079–2082, Seoul, Korea, May 20–23, 2012",
+  "year": 2012,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C3",
+  "type": "conference",
+  "authors": "F. Keskin and A. E. Cetin",
+  "title": "Time-Varying Lifting Structures for Single-Tree Complex Wavelet Transform",
+  "venue": "20th IEEE Signal Processing and Communications Applications Conference (SIU), pp. 1–4, Fethiye, Turkey, April 18–20, 2012 (Turkish)",
+  "year": 2012,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C2",
+  "type": "conference",
+  "authors": "F. Keskin, A. Suhre, T. Ersahin, R. Cetin-Atalay, and A. E. Cetin",
+  "title": "Carcinoma Cell Line Discrimination in Microscopic Images Using Unbalanced Wavelets",
+  "venue": "46th Annual Conference on Information Sciences and Systems (CISS), pp. 1–6, Princeton, NJ, USA, March 21–23, 2012",
+  "year": 2012,
+  "doi": null,
+  "status": "published"
+ },
+ {
+  "id": "C1",
+  "type": "conference",
+  "authors": "F. Keskin and A. E. Cetin",
+  "title": "Directionally Selective Fractional Wavelet Transform Using a 2-D Non-separable Unbalanced Lifting Structure",
+  "venue": "MUSCLE International Workshop on Computational Intelligence for Multimedia Understanding, pp. 102–113, Pisa, Italy, Dec. 13–15, 2011. Bibliometric Information",
+  "year": 2011,
+  "doi": null,
+  "status": "published"
+ }
+]

@@ -1,0 +1,175 @@
+[
+ {
+  "id": "J74",
+  "type": "journal",
+  "authors": "Y. Zhang, G. Pan, M. F. Keskin, O. Kaltiokallio, M. Valkama, and H. Wymeersch",
+  "title": "UNILocPro: Unified Localization Integrating Model-Based Geometry and Channel Charting",
+  "venue": "IEEE Transactions on Wireless Communications, early access, 2026",
+  "year": 2026,
+  "doi": "10.1109/TWC.2026.3756548",
+  "status": "published"
+ },
+ {
+  "id": "C72",
+  "type": "conference",
+  "authors": "N. Amani, P. Maity, M. F. Keskin, and H. Wymeersch",
+  "title": "Sparse OFDM Design for Interference and Ambiguity Mitigation in Multi-Static ISAC",
+  "venue": "IEEE WCNC 2026",
+  "year": 2026,
+  "doi": "10.1109/WCNC65185.2026.11555323",
+  "status": "published"
+ },
+ {
+  "id": "C73",
+  "type": "conference",
+  "authors": "A. Fadakar, M. F. Keskin, H. Chen, H. Wymeersch, and A. F. Molisch",
+  "title": "Near-Field RIS-Assisted Localization Under Mutual Coupling",
+  "venue": "IEEE ICC Workshops 2025, pp. 1470–1475",
+  "year": 2025,
+  "doi": "10.1109/ICCWorkshops67674.2025.11162429",
+  "status": "published"
+ },
+ {
+  "id": "P1",
+  "type": "preprint",
+  "authors": "F. H. Ilgac, E. Cisija, A. M. Ahmed, M. F. Keskin, A. Sezgin, and H. Wymeersch",
+  "title": "RIS-Aided Bistatic Radar for Rapid NLOS Sensing in the Terahertz Band",
+  "venue": "arXiv:2408.08096, 2024",
+  "year": 2024,
+  "doi": null,
+  "status": "preprint",
+  "url": "https://arxiv.org/abs/2408.08096"
+ },
+ {
+  "id": "P2",
+  "type": "preprint",
+  "authors": "D. Tagliaferri, S. Mura, M. F. Keskin, S. Dey, and H. Wymeersch",
+  "title": "Integrating Phase-Coherent Multistatic Imaging in Downlink D-MIMO Networks",
+  "venue": "arXiv:2510.04240, 2025",
+  "year": 2025,
+  "doi": null,
+  "status": "preprint",
+  "url": "https://arxiv.org/abs/2510.04240"
+ },
+ {
+  "id": "P3",
+  "type": "preprint",
+  "authors": "S. Dey, M. F. Keskin, D. Tagliaferri, G. Seco-Granados, M. Valkama, and H. Wymeersch",
+  "title": "POLO: Phase-Only Localization in Uplink Distributed MIMO Systems",
+  "venue": "arXiv:2512.10879, 2025",
+  "year": 2025,
+  "doi": null,
+  "status": "preprint",
+  "url": "https://arxiv.org/abs/2512.10879"
+ },
+ {
+  "id": "P4",
+  "type": "preprint",
+  "authors": "G. Pan, A. Özçelikkale, C. Häger, M. F. Keskin, and H. Wymeersch",
+  "title": "Semantic Communication for Rate-Limited Closed-Loop Distributed Communication-Sensing-Control Systems",
+  "venue": "arXiv:2512.19177, 2025",
+  "year": 2025,
+  "doi": null,
+  "status": "preprint",
+  "url": "https://arxiv.org/abs/2512.19177"
+ },
+ {
+  "id": "P5",
+  "type": "preprint",
+  "authors": "H. Huang, G. Pan, K. Huang, S. Zhang, Y. Zhang, M. F. Keskin, Z. Xing, and H. Wymeersch",
+  "title": "A Retrieval-Assisted Framework for Wireless Localization",
+  "venue": "arXiv:2603.06158, 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "preprint",
+  "url": "https://arxiv.org/abs/2603.06158"
+ },
+ {
+  "id": "P6",
+  "type": "preprint",
+  "authors": "Y. Ge, X. Tong, N. Vukmirović, M. F. Keskin, M. Erić, P. Djurić, and H. Wymeersch",
+  "title": "Frugal Radio SLAM: Coherent Imaging with One Subcarrier and One Snapshot in Distributed MIMO",
+  "venue": "arXiv:2604.13807, 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "preprint",
+  "url": "https://arxiv.org/abs/2604.13807"
+ },
+ {
+  "id": "P7",
+  "type": "preprint",
+  "authors": "H. Yiğitler, M. F. Keskin, O. Kaltiokallio, and R. Jäntti",
+  "title": "Ambient IoT Backscatter Devices as Passive Anchors for NLOS Cellular Positioning: Fundamental Limits",
+  "venue": "arXiv:2607.03459, 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "preprint",
+  "url": "https://arxiv.org/abs/2607.03459"
+ },
+ {
+  "id": "P8",
+  "type": "preprint",
+  "authors": "E. Talignani, F. Linsalata, M. F. Keskin, D. Scazzoli, A. Pourafzal, M. M. Mojahedian, and H. Wymeersch",
+  "title": "Dual-Orthogonality Waveforms for Integrated Communication and Imaging in Dynamic Multipath Channels",
+  "venue": "arXiv:2608.23294, 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "preprint",
+  "url": "https://arxiv.org/abs/2608.23294"
+ },
+ {
+  "id": "P9",
+  "type": "preprint",
+  "authors": "S. Dey, M. F. Keskin, D. Tagliaferri, G. Seco-Granados, and H. Wymeersch",
+  "title": "Radio Imaging and Resource Allocation in Frugal Multistatic D-MIMO ISAC Systems",
+  "venue": "arXiv:2608.27041, 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "preprint",
+  "url": "https://arxiv.org/abs/2608.27041"
+ },
+ {
+  "id": "P10",
+  "type": "preprint",
+  "authors": "M. M. Mojahedian, A. Pourafzal, M. F. Keskin, and H. Wymeersch",
+  "title": "Task-Aware Beamforming for Semantic Wireless Localization",
+  "venue": "arXiv:2609.14801, 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "preprint",
+  "url": "https://arxiv.org/abs/2609.14801"
+ },
+ {
+  "id": "P11",
+  "type": "preprint",
+  "authors": "F. Ayten, O. Kaltiokallio, J. Talvitie, A. Jain, M. C. Ilter, M. F. Keskin, E. S. Lohan, H. Wymeersch, and M. Valkama",
+  "title": "POPT: Physics-Informed Deep Learning for Phase-Only Positioning in Distributed MIMO",
+  "venue": "arXiv:2609.31218, 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "preprint",
+  "url": "https://arxiv.org/abs/2609.31218"
+ },
+ {
+  "id": "P12",
+  "type": "preprint",
+  "authors": "M. F. Keskin, S. Mura, M. Mizmizi, D. Tagliaferri, F. Liu, and H. Wymeersch",
+  "title": "Bistatic ISAC under Data Payload Uncertainty",
+  "venue": "arXiv:2610.05527, 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "preprint",
+  "url": "https://arxiv.org/abs/2610.05527"
+ },
+ {
+  "id": "P13",
+  "type": "preprint",
+  "authors": "M. F. Keskin, S. Karadag, N. Amani, N. Lyamin, A. Wyholt, and H. Wymeersch",
+  "title": "Phase-Coherent Multistatic Sensing under Phase Noise in Distributed ISAC",
+  "venue": "arXiv:2610.28816, 2026",
+  "year": 2026,
+  "doi": null,
+  "status": "preprint",
+  "url": "https://arxiv.org/abs/2610.28816"
+ }
+]
