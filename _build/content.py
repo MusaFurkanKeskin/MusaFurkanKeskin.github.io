@@ -36,20 +36,36 @@ LAB = {
 }
 
 BIO = [  # a string is a paragraph; a list is a bullet list
-    "I am a Senior Researcher and Docent in the <a href='" + CS_GROUP + "'>Communication Systems group</a> at Chalmers "
+    "I am a Senior Researcher and Docent in the <a href='" + CS_GROUP + "'>Communication Systems</a> group at Chalmers "
     "University of Technology, where I lead the <b>IMPACT</b> team within the <a href='" + CROSSNET + "'>CROSSNET</a> group. "
     "I work on signal processing for integrated sensing and communication (ISAC), radio localization and "
     "distributed sensing in 6G networks.",
-    "This work follows two main threads:",
-    ["<b>Fundamentals of ISAC</b>: performance limits, communication–sensing trade-offs, waveform and receiver design, "
-     "and the mitigation and exploitation of non-idealities such as intercarrier interference and phase noise.",
-     "<b>Distributed ISAC</b>: phase-coherent localization, multistatic sensing and imaging, with an emphasis on "
-     "exploiting large, sparsely sampled apertures while addressing challenges in ambiguity resolution, synchronization "
+    "This work follows two main threads, illustrated in these <a href='slides/#slide-1'>interactive slides</a>:",
+    ["<b>Fundamentals of ISAC</b>: performance limits, <a href='slides/#slide-5'>communication–sensing trade-offs</a>, "
+     "<a href='slides/#slide-6'>waveform and receiver design</a>, "
+     "and the mitigation and <a href='slides/#slide-8'>exploitation</a> of non-idealities such as intercarrier interference and "
+     "<a href='slides/#slide-7'>phase noise</a>.",
+     "<b>Distributed ISAC</b>: phase-coherent localization, <a href='slides/#slide-10'>multistatic sensing</a> and imaging, with an emphasis on "
+     "exploiting <a href='slides/#slide-11'>large, sparsely sampled apertures</a> while addressing challenges in ambiguity resolution, synchronization "
      "and resource allocation."],
     "My research is funded by the Swedish Research Council (VR Starting Grant), Vinnova, WASP and the European "
-    "Commission, including an earlier Marie Skłodowska-Curie Fellowship. I serve as an Associate Editor for the "
+    "Commission, including an earlier Marie Skłodowska-Curie Fellowship.",
+    "I serve as an Associate Editor for the "
     "<i>IEEE Transactions on Signal Processing</i> and the <i>IEEE Transactions on Communications</i>, and have "
     "previously served as an Associate Editor for the <i>IEEE Transactions on Mobile Computing</i>.",
+]
+
+# Interactive slides: (slide number, title, one-line question). The deck itself is copied by build.py.
+SLIDES = [
+    ("Basics", "purple", [(3, "Monostatic sensing", "What does the base station hear back?"),
+                          (4, "OFDM model", "Where do range and velocity appear in the signal?")]),
+    ("Trade-offs", "blue", [(5, "Constellation", "Which symbols suit data, and which suit sensing?"),
+                            (6, "Power allocation", "Which subcarriers should receive the power?")]),
+    ("Phase noise", "amber", [(7, "Phase noise and distance", "Why does a distant target look noisier?"),
+                              (8, "Phase noise as a friend", "Can phase noise reveal the true range?"),
+                              (9, "Sensing privacy", "Can a poor oscillator keep an eavesdropper from sensing?")]),
+    ("Distributed ISAC", "teal", [(10, "Location-dependent phase noise", "Does the target location matter?"),
+                                  (11, "Impact of deployment", "What if the access points are spread out?")]),
 ]
 
 # Research areas. "pubs" lists publication ids from pubs.json shown as key papers.

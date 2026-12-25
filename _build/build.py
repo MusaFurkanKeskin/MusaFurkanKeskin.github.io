@@ -25,7 +25,7 @@ esc = html.escape
 
 
 def write(rel, text):
-    if rel.endswith(".html"):
+    if rel.endswith(".html") and not rel.startswith("slides/"):
         text = re.sub(r"<a href='([^']*)'", r'<a href="\1"', text)
         text = new_tab(text)
     path = os.path.join(ROOT, rel)
@@ -147,6 +147,7 @@ def sort_key(p):
 
 # ------------------------------------------------------------------ layout
 NAV = [("index.html", "Home"), ("research.html", "Research"), ("publications.html", "Publications"),
+       ("slides.html", "Interactive Slides"),
        ("projects.html", "Projects"), ("people.html", "People"), ("talks.html", "Talks & Teaching"),
        ("cv.html", "CV & Service")]
 
@@ -210,7 +211,7 @@ def page(fname, title, body, desc=None):
 
 def new_tab(html_text):
     """Open external links and hosted documents in a new tab."""
-    return re.sub(r'<a (?![^>]*target=)([^>]*?)href="(https?://|assets/docs/)',
+    return re.sub(r'<a (?![^>]*target=)([^>]*?)href="(https?://|assets/docs/|slides/)',
                   r'<a target="_blank" rel="noopener" \1href="\2', html_text)
 
 
@@ -305,7 +306,8 @@ def build_research():
  <h1>Research</h1>
  <p class="lead">IMPACT develops signal processing for networks that communicate and sense with the same radio signals.
  We work across theory (performance bounds and trade-offs), algorithms (estimation, detection and tracking) and
- validation with <a href="#demos">experimental demonstrations</a>.</p>
+ validation with <a href="#demos">experimental demonstrations</a>. Some of the main ideas are explained in these
+ <a href="slides/#slide-1">interactive slides</a>.</p>
 </section>
 <div class="wrap">{blocks}</div>
 <section class="wrap" id="demos">
@@ -345,6 +347,29 @@ def build_publications():
 """
     write("publications.html", page("publications.html", "Publications", body,
                                     "Publications of Musa Furkan Keskin on ISAC, radio localization, hardware impairments and 6G."))
+
+
+def build_slides():
+    """Page with the live deck. Copies the finished deck from the Interactive_Slides project when it is on this computer."""
+    src = os.path.join(ROOT, "..", "Interactive_Slides", "Monostatic_ISAC_pilot.html")
+    if os.path.exists(src):
+        write("slides/index.html", open(src, encoding="utf-8").read())
+    groups = "".join(
+        f'<div class="area {color}"><h3>{esc(name)}</h3><ul class="slist">'
+        + "".join(f'<li><a href="slides/#slide-{n}" target="deck">{esc(t)}</a><span class="muted">{esc(q)}</span></li>' for n, t, q in items)
+        + "</ul></div>" for name, color, items in C.SLIDES)
+    body = f"""
+<section class="wrap pagehead"><h1>Interactive Slides</h1>
+<p class="lead">Move the sliders and see how data and sensing compete for the same signal, and how oscillator phase noise
+can hurt or help. Select a topic below the slides to jump to it.</p></section>
+<section class="wrap">
+ <div class="deck"><iframe name="deck" src="slides/" title="Monostatic and Distributed ISAC: Trade-Offs and Non-Idealities" allow="fullscreen"></iframe></div>
+ <p><a class="arrow" href="slides/">Open the slides in a new tab &rarr;</a></p>
+ <div class="areas" id="topics">{groups}</div>
+</section>
+"""
+    write("slides.html", page("slides.html", "Interactive Slides", body,
+                              "Interactive slides on monostatic and distributed ISAC: trade-offs, waveforms and phase noise."))
 
 
 def build_projects():
@@ -445,5 +470,5 @@ def build_assets():
 
 if __name__ == "__main__":
     build_assets()
-    build_index(); build_research(); build_publications(); build_projects(); build_people(); build_talks(); build_cv()
+    build_index(); build_research(); build_publications(); build_slides(); build_projects(); build_people(); build_talks(); build_cv()
     print("built", len(PUBS), "publications;", len(C.TALKS), "talks")
