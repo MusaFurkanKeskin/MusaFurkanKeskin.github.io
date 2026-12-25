@@ -5,7 +5,7 @@ extra_pubs.json until they are in the CV (pubs.json is generated from the CV), t
 Sources: CV.pdf, CV_scattered_activities_supporting_document.pdf, Chalmers profile page (Dec. 2026).
 """
 
-UPDATED = "24 December 2026"
+UPDATED = "25 December 2026"
 BASE_URL = "https://musafurkankeskin.github.io"
 
 PROFILE = {
@@ -302,3 +302,22 @@ EDUCATION = [  # (year, degree, thesis title or None, thesis url or None)
      "http://signal.ee.bilkent.edu.tr/Theses/FurkanKeskin.pdf"),
     ("2010", "B.Sc., Electrical and Electronics Engineering, Bilkent University", None, None),
 ]
+
+# ------------------------------------------------------------------ search engines and link previews
+# One description per page (shown under the title in search results; about 150 characters)
+DESCRIPTIONS = {
+    "index.html": "Musa Furkan Keskin, Senior Researcher at Chalmers University of Technology, works on integrated sensing and communication (ISAC), radio localization and distributed sensing in 6G.",
+    "research.html": "Research of the IMPACT team at Chalmers: ISAC under phase noise and other hardware impairments, phase-coherent distributed sensing, ISAC trade-offs and trustworthy positioning.",
+    "publications.html": "Journal articles, conference papers, book chapters and preprints by Musa Furkan Keskin on ISAC, OFDM radar, radio localization, phase noise and 6G.",
+    "slides.html": "Interactive slides on integrated sensing and communication (ISAC): move the sliders to explore rate and sensing trade-offs, phase noise, privacy and distributed sensing.",
+    "projects.html": "Research projects of Musa Furkan Keskin at Chalmers on 6G localization, sensing and ISAC, including 6G-PERCEF, AIR-SENSE-6G, ISLANDS and HDD-MIMO.",
+    "people.html": "Postdoctoral researchers, Ph.D. students, visitors and alumni working with Musa Furkan Keskin at Chalmers on ISAC, localization and distributed sensing.",
+    "talks.html": "Tutorials, invited talks and teaching by Musa Furkan Keskin on ISAC trade-offs, hardware non-idealities and radio localization, including IEEE GLOBECOM 2026.",
+    "cv.html": "CV of Musa Furkan Keskin: Senior Researcher and Docent at Chalmers, positions, education, grants and awards, editorial boards and academic service.",
+}
+NAME_VARIANTS = ["Furkan Keskin", "M. F. Keskin"]
+KNOWS_ABOUT = ["Integrated sensing and communication (ISAC)", "Radio localization", "Distributed sensing", "Phase noise",
+               "Hardware impairments", "OFDM radar", "6G", "Signal processing"]
+SLIDES_PREVIEW = "assets/img/slides-preview.png"  # 1200 x 630, shown when the slides are shared
+# Codes from Google Search Console and Bing Webmaster Tools (the "content" part of the HTML tag)
+VERIFICATION = {"google-site-verification": "", "msvalidate.01": ""}

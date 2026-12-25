@@ -122,9 +122,13 @@ def venue_text(p):
     return v
 
 
+def pub_url(p):
+    return f"https://doi.org/{p['doi']}" if p.get("doi") else p.get("url") or EXTRA.get(p["id"])
+
+
 def pub_html(p, show_id=True, tags=True):
     title = esc(p["title"])
-    url = f"https://doi.org/{p['doi']}" if p.get("doi") else p.get("url") or EXTRA.get(p["id"])
+    url = pub_url(p)
     t_html = f'<a href="{url}">{title}</a>' if url else title
     badges = ""
     if p["status"] == "accepted":
@@ -145,6 +149,57 @@ def sort_key(p):
     return (p["year"] or 0, {"journal": 2, "conference": 1, "chapter": 0, "preprint": -1}[p["type"]], int(p["id"][1:]))
 
 
+# ------------------------------------------------------------------ data for search engines (schema.org)
+PERSON_ID = C.BASE_URL + "/#person"
+CHALMERS = {"@type": "CollegeOrUniversity", "name": "Chalmers University of Technology", "url": "https://www.chalmers.se/en/"}
+
+
+def ld_script(data):
+    text = json.dumps({"@context": "https://schema.org", **data}, ensure_ascii=False, separators=(",", ":"))
+    return '<script type="application/ld+json">' + text.replace("<", "\\u003c") + "</script>"
+
+
+def ld_person():
+    return ld_script({"@type": "ProfilePage", "url": C.BASE_URL + "/", "mainEntity": {
+        "@type": "Person", "@id": PERSON_ID, "name": C.PROFILE["name"], "alternateName": C.NAME_VARIANTS,
+        "jobTitle": C.PROFILE["title"], "url": C.BASE_URL + "/", "email": C.PROFILE["email"],
+        "image": C.BASE_URL + "/" + C.PROFILE["photo"], "description": C.DESCRIPTIONS["index.html"],
+        "affiliation": CHALMERS, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Bilkent University"},
+        "sameAs": [u for _, u, k in C.LINKS if k in ("scholar", "orcid", "linkedin", "chalmers")],
+        "knowsAbout": C.KNOWS_ABOUT}})
+
+
+def ld_authors(text):
+    """Author list of a paper; Furkan's entry points to his profile."""
+    names = [n.strip() for n in re.split(r",\s*(?:and\s+)?|\s+and\s+", text) if n.strip() and not re.match(r"et\.? al", n.strip())]
+    if not {"M. F. Keskin", "F. Keskin"} & set(names):  # list shortened with "et al." in the CV
+        names.append("M. F. Keskin")
+    return [{"@type": "Person", "name": C.PROFILE["name"], "@id": PERSON_ID} if n in ("M. F. Keskin", "F. Keskin")
+            else {"@type": "Person", "name": n} for n in names]
+
+
+def ld_publications(pubs):
+    items = []
+    for i, p in enumerate(pubs, 1):
+        art = {"@type": "Chapter" if p["type"] == "chapter" else "ScholarlyArticle", "name": p["title"], "author": ld_authors(p["authors"])}
+        if p["year"]:
+            art["datePublished"] = str(p["year"])
+        if pub_url(p):
+            art["url"] = pub_url(p)
+        items.append({"@type": "ListItem", "position": i, "item": art})
+    return ld_script({"@type": "CollectionPage", "url": C.BASE_URL + "/publications.html", "name": "Publications",
+                      "about": {"@id": PERSON_ID}, "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": items}})
+
+
+def ld_slides():
+    return ld_script({"@type": "LearningResource", "name": "Monostatic and Distributed ISAC: Trade-Offs and Non-Idealities",
+                      "description": C.DESCRIPTIONS["slides.html"], "url": C.BASE_URL + "/slides/", "inLanguage": "en",
+                      "learningResourceType": "Interactive slides", "isAccessibleForFree": True,
+                      "image": C.BASE_URL + "/" + C.SLIDES_PREVIEW,
+                      "author": {"@type": "Person", "@id": PERSON_ID, "name": C.PROFILE["name"], "url": C.BASE_URL + "/"},
+                      "about": [t for _, _, items in C.SLIDES for _, t, _ in items]})
+
+
 # ------------------------------------------------------------------ layout
 NAV = [("index.html", "Home"), ("research.html", "Research"), ("publications.html", "Publications"),
        ("slides.html", "Interactive Slides"),
@@ -152,23 +207,13 @@ NAV = [("index.html", "Home"), ("research.html", "Research"), ("publications.htm
        ("cv.html", "CV & Service")]
 
 
-def page(fname, title, body, desc=None):
-    desc = desc or (f"{C.PROFILE['name']}, {C.PROFILE['title']} at Chalmers University of Technology. "
-                    f"IMPACT: impairment-aware communication and sensing, ISAC, radio localization and 6G.")
+def page(fname, title, body, ld="", image=None):
+    desc = C.DESCRIPTIONS[fname]
+    verify = "".join(f'<meta name="{n}" content="{esc(v)}">\n' for n, v in C.VERIFICATION.items() if v and fname == "index.html")
+    card = '\n<meta name="twitter:card" content="summary_large_image">' if image else ""
     nav = "".join(f'<a href="{h}"{" class=active aria-current=page" if h == fname else ""}>{t}</a>' for h, t in NAV)
     full_title = f"{title} | {C.PROFILE['name']}" if fname != "index.html" else f"{C.PROFILE['name']} | IMPACT @ Chalmers"
     url = C.BASE_URL + "/" + ("" if fname == "index.html" else fname)
-    ld = ""
-    if fname == "index.html":
-        ld = json.dumps({
-            "@context": "https://schema.org", "@type": "Person", "name": C.PROFILE["name"],
-            "jobTitle": C.PROFILE["title"], "url": C.BASE_URL, "email": C.PROFILE["email"],
-            "image": C.BASE_URL + "/" + C.PROFILE["photo"],
-            "affiliation": {"@type": "CollegeOrUniversity", "name": "Chalmers University of Technology"},
-            "sameAs": [u for _, u, k in C.LINKS if k in ("scholar", "orcid", "linkedin", "chalmers")],
-            "knowsAbout": ["Integrated sensing and communication", "Radio localization", "Hardware impairments",
-                           "6G", "Signal processing"]}, ensure_ascii=False)
-        ld = f'<script type="application/ld+json">{ld}</script>'
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -181,8 +226,8 @@ def page(fname, title, body, desc=None):
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{C.BASE_URL}/{C.PROFILE['photo']}">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<meta property="og:image" content="{C.BASE_URL}/{image or C.PROFILE['photo']}">{card}
+{verify}<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/style.css">
 {ld}
 </head>
@@ -283,7 +328,7 @@ def build_index():
  </div>
 </section>
 """
-    write("index.html", page("index.html", "Home", body))
+    write("index.html", page("index.html", "Home", body, ld_person()))
 
 
 def build_research():
@@ -315,9 +360,7 @@ def build_research():
  <div class="grid3">{demos}</div>
 </section>
 """
-    write("research.html", page("research.html", "Research", body,
-                                "Research of IMPACT at Chalmers: impairment-aware ISAC, phase-coherent distributed sensing, "
-                                "ISAC trade-offs and waveforms, trustworthy positioning."))
+    write("research.html", page("research.html", "Research", body))
 
 
 def build_publications():
@@ -346,7 +389,7 @@ def build_publications():
 <div class="wrap" id="publist">{groups}</div>
 """
     write("publications.html", page("publications.html", "Publications", body,
-                                    "Publications of Musa Furkan Keskin on ISAC, radio localization, hardware impairments and 6G."))
+                                    ld_publications(sorted(PUBS, key=sort_key, reverse=True))))
 
 
 def build_slides():
@@ -368,8 +411,7 @@ can hurt or help. Select a topic below the slides to jump to it.</p></section>
  <div class="areas" id="topics">{groups}</div>
 </section>
 """
-    write("slides.html", page("slides.html", "Interactive Slides", body,
-                              "Interactive slides on monostatic and distributed ISAC: trade-offs, waveforms and phase noise."))
+    write("slides.html", page("slides.html", "Interactive Slides", body, ld_slides(), C.SLIDES_PREVIEW))
 
 
 def build_projects():
@@ -462,7 +504,7 @@ def build_assets():
     write("assets/img/impact-mark.svg", mark_svg(256, "gm"))
     write("assets/img/impact-logo.svg", wordmark_svg(text_fill="#2a2140", gid="gl"))
     write("assets/img/impact-logo-dark.svg", wordmark_svg(text_fill="#ffffff", sub_fill="#c9c6d8", gid="gd"))
-    urls = [C.BASE_URL + "/"] + [f"{C.BASE_URL}/{h}" for h, _ in NAV[1:]]
+    urls = [C.BASE_URL + "/"] + [f"{C.BASE_URL}/{h}" for h, _ in NAV[1:]] + [C.BASE_URL + "/slides/"]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {C.BASE_URL}/sitemap.xml\n")
