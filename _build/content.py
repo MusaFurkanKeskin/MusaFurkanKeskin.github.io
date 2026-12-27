@@ -5,7 +5,7 @@ extra_pubs.json until they are in the CV (pubs.json is generated from the CV), t
 Sources: CV.pdf, CV_scattered_activities_supporting_document.pdf, Chalmers profile page (Dec. 2026).
 """
 
-UPDATED = "25 December 2026"
+UPDATED = "27 December 2026"
 BASE_URL = "https://musafurkankeskin.github.io"
 
 PROFILE = {
@@ -45,10 +45,11 @@ BIO = [  # a string is a paragraph; a list is a bullet list
      "<a href='slides/#slide-6'>waveform and receiver design</a>, "
      "and mitigation and <a href='slides/#slide-8'>exploitation</a> of non-idealities such as intercarrier interference and "
      "<a href='slides/#slide-7'>phase noise</a>.",
-     "<b>Distributed ISAC</b>: phase-coherent localization, <a href='slides/#slide-10'>multistatic sensing</a> and imaging, with an emphasis on "
+     "<b>Distributed ISAC</b>: phase-coherent localization, <a href='slides/#slide-9'>sensing privacy</a>, <a href='slides/#slide-10'>multistatic sensing</a> and imaging, with an emphasis on "
      "exploiting <a href='slides/#slide-11'>large, sparsely sampled apertures</a> while addressing challenges in ambiguity resolution, synchronization "
      "and resource allocation."],
-    "My research is funded by the Swedish Research Council (VR Starting Grant), Vinnova, WASP and the European "
+    "My <a href='research.html'>research</a> is <a href='projects.html'>funded</a> by the Swedish "
+    "Research Council (VR Starting Grant), Vinnova, WASP and the European "
     "Commission, including an earlier Marie Skłodowska-Curie Fellowship.",
     "I serve as an Associate Editor for the "
     "<i>IEEE Transactions on Signal Processing</i> and the <i>IEEE Transactions on Communications</i>, and have "
@@ -254,43 +255,47 @@ EDITORIAL = [  # (journal, role, period)
     ("IEEE Transactions on Mobile Computing", "Associate Editor", "2025–2026"),
 ]
 SERVICE = [  # (heading, [(period, what, detail)])
-    ("Conference organization", [
-        ("2026", "Special session organizer, IEEE ISAC 2026, Lisbon", "6G ISAC Security and Privacy"),
-        ("2026", "Panel organizer, IEEE ICC 2026", "Integration of Sensing and Communication with Physical AI"),
-        ("2026", "Winter School co-organizer, IEEE JC&S 2026", ""),
+    ("Conference Organization", [
+        ("2026", "Special Session Organizer, IEEE ISAC 2026, Lisbon", "6G ISAC Security and Privacy"),
+        ("2026", "Panel Organizer, IEEE ICC 2026", "Integration of Sensing and Communication with Physical AI"),
+        ("2026", "Winter School Co-Organizer, IEEE JC&S 2026", ""),
         ("2025", "Track Co-Chair, IEEE VTC 2025-Spring", "Positioning, Navigation and Sensing"),
     ]),
-    ("Community roles", [
+    ("Community Roles", [
         ("2026–", "Member, EURASIP Technical Area Committee", "Signal Processing for Communications and Networking"),
-        ("2024–", "WASP affiliated faculty", ""),
-        ("2023–", "Co-organizer, distinguished seminar series", "Communication Systems group, Chalmers"),
-        ("2024", "Chalmers delegate, ETSI ISG ISAC", ""),
+        ("2024–", "WASP Affiliated Faculty", ""),
+        ("2023–", "Co-Organizer, Distinguished Seminar Series", "Communication Systems Group, Chalmers"),
+        ("2024", "Chalmers Delegate, ETSI ISG ISAC", ""),
     ]),
-    ("Ph.D. and licentiate theses", [
-        ("2027", "External pre-examiner, University of Oulu", "Ph.D. thesis of Tianyu Fang"),
-        ("2026", "Committee member, Ghent University", "Ph.D. thesis of José Miguel Menéndez Sánchez"),
-        ("2024", "Discussion leader, Linköping University", "Licentiate thesis of Ahmet Kaplan"),
+    ("Ph.D. and Licentiate Theses", [
+        ("2027", "External Pre-Examiner, University of Oulu", "Ph.D. Thesis of Tianyu Fang"),
+        ("2026", "Committee Member, Ghent University", "Ph.D. Thesis of José Miguel Menéndez Sánchez"),
+        ("2024", "Discussion Leader, Linköping University", "Licentiate Thesis of Ahmet Kaplan"),
     ]),
-    ("Reviewing and membership", [
-        ("", "Reviewer for IEEE journals", "TSP, TWC, TCOM, TVT, JSTSP and JSAC"),
+    ("Reviewing and Membership", [
+        ("", "Reviewer for IEEE Journals", "TSP, TWC, TCOM, TVT, JSTSP and JSAC"),
         ("", "IEEE Senior Member", "Signal Processing, Communications and Vehicular Technology Societies"),
     ]),
 ]
 
-AWARDS = [
-    "Swedish Research Council (VR) Starting Grant (6G-PERCEF), 2024",
-    "EU Marie Skłodowska-Curie Individual Fellowship (OTFS-RADCOM), 2020–2022",
-    "IEEE Turkey Section Best Ph.D. Thesis Award, 2019",
+AWARDS = [  # (year, text, [(link label, url)]); links from the CV
+    ("2024", "Swedish Research Council (VR) Starting Grant (6G-PERCEF)",
+     [("Project", "https://research.chalmers.se/en/project/11971"),
+      ("News", "https://www.chalmers.se/en/current/news/e2-research-project-in-6g-receives-funding-from-the-swedish-research-council/")]),
+    ("2020–2022", "EU Marie Skłodowska-Curie Individual Fellowship (OTFS-RADCOM)",
+     [("Project", "https://cordis.europa.eu/project/id/888913")]),
+    ("2019", "IEEE Turkey Section Best Ph.D. Thesis Award",
+     [("News", "https://ee.bilkent.edu.tr/en/index.php/all-news/phd-graduate-receives-ieee-turkey-doctoral-thesis-award/")]),
 ]
 
 CAREER = [
     ("2026–", "Senior Researcher, Chalmers University of Technology"),
     ("2022–2026", "Researcher, Chalmers University of Technology"),
     ("2020–2022", "Researcher and MSCA Fellow, Chalmers University of Technology"),
-    ("2018–2019", "Postdoctoral researcher, Chalmers University of Technology"),
-    ("2016–2018", "Research and teaching assistant, Bilkent University"),
-    ("2015–2016", "Radar systems engineer, ASELSAN, Turkey"),
-    ("2012–2015", "Systems engineer, MIKES, Turkey"),
+    ("2018–2019", "Postdoctoral Researcher, Chalmers University of Technology"),
+    ("2016–2018", "Research and Teaching Assistant, Bilkent University"),
+    ("2015–2016", "Radar Systems Engineer, ASELSAN, Turkey"),
+    ("2012–2015", "Systems Engineer, MIKES, Turkey"),
 ]
 EDUCATION = [  # (year, degree, thesis title or None, thesis url or None)
     ("2026", "Docent in Communication Systems, Chalmers University of Technology", None, None),
@@ -299,7 +304,7 @@ EDUCATION = [  # (year, degree, thesis title or None, thesis url or None)
      "https://repository.bilkent.edu.tr/bitstream/handle/11693/47870/PhD_Thesis_Musa_Furkan_Keskin.pdf?sequence=1&isAllowed=y"),
     ("2012", "M.Sc., Electrical and Electronics Engineering, Bilkent University",
      "Image Processing Methods for Computer-Aided Interpretation of Microscopic Images",
-     "http://signal.ee.bilkent.edu.tr/Theses/FurkanKeskin.pdf"),
+     "https://repository.bilkent.edu.tr/items/6bf9f7b6-3dc8-4ab3-a75a-19ece2c554b2"),
     ("2010", "B.Sc., Electrical and Electronics Engineering, Bilkent University", None, None),
 ]
 

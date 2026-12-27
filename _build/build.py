@@ -9,6 +9,7 @@ import html, json, math, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
+import art  # noqa: E402
 import content as C  # noqa: E402
 
 PUBS = json.load(open(os.path.join(HERE, "pubs.json"), encoding="utf-8"))
@@ -291,7 +292,7 @@ def recent_talks(n):
 def build_index():
     recent = sorted([p for p in PUBS if p["type"] == "journal"], key=sort_key, reverse=True)[:5]
     areas = "".join(
-        f'<a class="area {a["color"]}" href="research.html#{a["key"]}"><h3>{esc(a["title"])}</h3>'
+        f'<a class="area {a["color"]}" href="research.html#{a["key"]}">{art.svg(a["key"])}<h3>{esc(a["title"])}</h3>'
         f'<p class="atag">{esc(a["tag"])}</p></a>' for a in C.RESEARCH)
     bio = "".join(f"<p>{b}</p>" if isinstance(b, str) else "<ul>" + "".join(f"<li>{x}</li>" for x in b) + "</ul>"
                   for b in C.BIO)
@@ -349,8 +350,8 @@ def build_research():
     body = f"""
 <section class="wrap pagehead">
  <h1>Research</h1>
- <p class="lead">IMPACT develops signal processing for networks that communicate and sense with the same radio signals.
- We work across theory (performance bounds and trade-offs), algorithms (estimation, detection and tracking) and
+ <p class="lead wide">IMPACT develops signal processing for networks that communicate and sense with the same radio signals.
+ We work across theory (bounds and trade-offs), algorithms (detection, estimation and tracking) and
  validation with <a href="#demos">experimental demonstrations</a>. Some of the main ideas are explained in these
  <a href="slides/#slide-1">interactive slides</a>.</p>
 </section>
@@ -480,6 +481,9 @@ def build_cv():
                   + (f'<span class="muted thesis">Thesis: <a href="{esc(u)}">{esc(t)}</a></span>' if t else "")
                   + "</span></li>" for y, d, t, u in C.EDUCATION)
     tiles = "".join(f'<div class="ed"><h4>{esc(j)}</h4><p>{esc(r)}<span>{esc(w)}</span></p></div>' for j, r, w in C.EDITORIAL)
+    awards = "".join(f'<li><span class="ndate">{w}</span><span>{esc(t)}' + "".join(f' <a class="alink" href="{u}">{esc(l)}</a>' for l, u in links)
+                     + "</span></li>" for w, t, links in C.AWARDS)
+
     def entry(when, what, detail):
         return (f'<li>{f"<span class=ndate>{esc(when)}</span>" if when else ""}<span><b>{esc(what)}</b>'
                 f'{"<span class=muted>" + esc(detail) + "</span>" if detail else ""}</span></li>')
@@ -489,11 +493,11 @@ def build_cv():
 <section class="wrap pagehead"><h1>CV &amp; Service</h1></section>
 <section class="wrap two">
  <div><h2 class="sec">Positions</h2><ul class="news">{tl(C.CAREER)}</ul></div>
- <div><h2 class="sec">Education</h2><ul class="news">{edu}</ul>
-  <h2 class="sec">Grants and awards</h2><ul class="plain">{"".join("<li>" + esc(a) + "</li>" for a in C.AWARDS)}</ul></div>
+ <div><h2 class="sec">Education</h2><ul class="news">{edu}</ul></div>
 </section>
+<section class="wrap"><h2 class="sec">Grants and Awards</h2><ul class="news">{awards}</ul></section>
 <section class="wrap"><h2 class="sec">Service</h2>
- <div class="srow edrow"><h3>Editorial boards</h3><div class="eds">{tiles}</div></div>
+ <div class="srow edrow"><h3>Editorial Boards</h3><div class="eds">{tiles}</div></div>
  {serv}</section>
 """
     write("cv.html", page("cv.html", "CV & Service", body))
