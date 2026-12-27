@@ -9,7 +9,7 @@
   // Links to interactive slides show a small picture of the slide. The general link (slide 1) alternates between a few slides.
   var links = document.querySelectorAll('main a[href^="slides/#slide-"]:not([target="deck"])');
   if (links.length && window.matchMedia("(hover: hover)").matches) {
-    var box, img, note, wait, cycle, calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches, tour = [10, 7, 5, 11];
+    var box, img, note, wait, cycle, tour = [10, 7, 5, 11];
     var src = function (n) { return "assets/img/slides/slide-" + n + ".webp"; };
     var hide = function () { clearTimeout(wait); clearInterval(cycle); if (box) box.classList.remove("on"); };
     var show = function (a) {
@@ -22,7 +22,7 @@
       img.src = src(n === 1 ? tour[0] : n); note.textContent = n === 1 ? "12 interactive slides, click to open" : "Slide " + n + ", click to open";
       if (n === 1) {
         tour.forEach(function (k) { new Image().src = src(k); });
-        if (!calm) cycle = setInterval(function () { img.src = src(tour[++i % tour.length]); }, 1500);
+        cycle = setInterval(function () { img.src = src(tour[++i % tour.length]); }, 1500);
       }
       var r = a.getClientRects()[0], h = box.offsetHeight || 236;
       box.style.left = Math.max(10, Math.min(r.left, innerWidth - 382)) + "px";
