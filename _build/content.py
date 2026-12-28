@@ -5,7 +5,7 @@ extra_pubs.json until they are in the CV (pubs.json is generated from the CV), t
 Sources: CV.pdf, CV_scattered_activities_supporting_document.pdf, Chalmers profile page (Dec. 2026).
 """
 
-UPDATED = "27 December 2026"
+UPDATED = "28 December 2026"
 BASE_URL = "https://musafurkankeskin.github.io"
 
 PROFILE = {

@@ -1,5 +1,15 @@
 [
  {
+  "id": "J75",
+  "type": "journal",
+  "authors": "E. Talignani, F. Linsalata, M. F. Keskin, D. Scazzoli, A. Pourafzal, M. M. Mojahedian, and H. Wymeersch",
+  "title": "Dual-Orthogonality Waveforms for Integrated Communication and Imaging in Dynamic Multipath Channels",
+  "venue": "IEEE Journal on Selected Areas in Communications, early access, 2026",
+  "year": 2026,
+  "doi": "10.1109/JSAC.2026.3768501",
+  "status": "published"
+ },
+ {
   "id": "J74",
   "type": "journal",
   "authors": "Y. Zhang, G. Pan, M. F. Keskin, O. Kaltiokallio, M. Valkama, and H. Wymeersch",
@@ -105,17 +115,6 @@
   "doi": null,
   "status": "preprint",
   "url": "https://arxiv.org/abs/2607.03459"
- },
- {
-  "id": "P8",
-  "type": "preprint",
-  "authors": "E. Talignani, F. Linsalata, M. F. Keskin, D. Scazzoli, A. Pourafzal, M. M. Mojahedian, and H. Wymeersch",
-  "title": "Dual-Orthogonality Waveforms for Integrated Communication and Imaging in Dynamic Multipath Channels",
-  "venue": "arXiv:2608.23294, 2026",
-  "year": 2026,
-  "doi": null,
-  "status": "preprint",
-  "url": "https://arxiv.org/abs/2608.23294"
  },
  {
   "id": "P9",

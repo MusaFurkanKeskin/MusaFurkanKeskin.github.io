@@ -44,10 +44,10 @@
   "type": "journal",
   "authors": "M. Marchese, M. F. Keskin, P. Savazzi, and H. Wymeersch",
   "title": "Exploiting Structural Sparsity and Delay-Doppler Decoupling for Low-Complexity OTFS-ISAC Receivers",
-  "venue": "IEEE Open Journal of the Communications Society, accepted for publication, Oct. 2026",
+  "venue": "IEEE Open Journal of the Communications Society, vol. 7, pp. 12886–12906, 2026",
   "year": 2026,
-  "doi": null,
-  "status": "accepted"
+  "doi": "10.1109/OJCOMS.2026.3741196",
+  "status": "published"
  },
  {
   "id": "J71",
@@ -63,11 +63,11 @@
   "id": "J70",
   "type": "journal",
   "authors": "B. Chatelier, V. Corlay, M. F. Keskin, M. Crussiere, H. Wymeersch, and L. L. Magoarou",
-  "title": "Model-based Neural Data Augmentation for sub-wavelength Radio Localization",
-  "venue": "IEEE Transactions on Wireless Communications, accepted for publication, July 2026",
+  "title": "Model-Based Implicit Neural Representation for Sub-Wavelength Radio Localization",
+  "venue": "IEEE Transactions on Wireless Communications, vol. 25, pp. 23128–23143, 2026",
   "year": 2026,
-  "doi": null,
-  "status": "accepted"
+  "doi": "10.1109/TWC.2026.3720924",
+  "status": "published"
  },
  {
   "id": "J69",
@@ -153,7 +153,7 @@
   "id": "J61",
   "type": "journal",
   "authors": "Y. Wu, L. Sanguinetti, M. F. Keskin, U. Gustavsson, A. Graell i Amat, and H. Wymeersch",
-  "title": "Uplink Cell-Free Massive MIMO OFDM with Phase Noise-Aware Channel Estimation: Separate and Shared LOs",
+  "title": "Uplink Cell-Free Massive MIMO OFDM with Phase Noise-Aware Channel Estimation: Separate and Shared Local Oscillators",
   "venue": "IEEE Transactions on Wireless Communications, vol. 25, pp. 1656–1673, 2026",
   "year": 2026,
   "doi": "10.1109/TWC.2025.3592289",
@@ -243,7 +243,7 @@
   "id": "J52",
   "type": "journal",
   "authors": "M. F. Keskin, M. M. Mojahedian, J. O. Lacruz, C. Marcus, O. Eriksson, A. Giorgetti, J. Widmer, and H. Wymeersch",
-  "title": "Fundamental Trade-Offs in Monostatic ISAC: A Holistic Investigation Towards 6G",
+  "title": "Fundamental Trade-Offs in Monostatic ISAC: A Holistic Investigation Toward 6G",
   "venue": "IEEE Transactions on Wireless Communications, vol. 24, no. 9, pp. 7856–7873, Sept. 2025",
   "year": 2025,
   "doi": "10.1109/TWC.2025.3563197",
@@ -323,7 +323,7 @@
   "id": "J44",
   "type": "journal",
   "authors": "J. M. Mateos-Ramos, C. Häger, M. F. Keskin, L. L. Magoarou, and H. Wymeersch",
-  "title": "Model-Based End-to-End Learning for Multi-Target Integrated Sensing and Communication",
+  "title": "Model-Based End-to-End Learning for Multi-Target Integrated Sensing and Communication Under Hardware Impairments",
   "venue": "IEEE Transactions on Wireless Communications, vol. 24, no. 3, pp. 2574–2589, March 2025",
   "year": 2025,
   "doi": "10.1109/TWC.2024.3522667",
@@ -883,10 +883,10 @@
   "id": "C59",
   "type": "conference",
   "authors": "F. Ayten, M. F. Keskin, A. Jain, M. C. Ilter, O. Kaltiokallio, J. Talvitie, E. S. Lohan, and M. Valkama",
-  "title": "Phase-Only Positioning in Distributed MIMO: AP Selection using Deep Learning",
+  "title": "Phase-Only Positioning in Distributed MIMO Under Phase Impairments: AP Selection Using Deep Learning",
   "venue": "ICASSP 2026",
   "year": 2026,
-  "doi": null,
+  "doi": "10.1109/ICASSP55912.2026.11464569",
   "status": "published"
  },
  {
@@ -953,10 +953,10 @@
   "id": "C52",
   "type": "conference",
   "authors": "G. Pan, Z. Li, A. Özçelikkale, C. Häger, M. F. Keskin, and H. Wymeersch",
-  "title": "Rate-Limited Closed-Loop Distributed ISAC Systems: An Autoencoder Approach",
+  "title": "Observation Compression in Rate-Limited Closed-Loop Distributed ISAC Systems: From Signal Reconstruction to Control",
   "venue": "IEEE GLOBECOM Workshops 2025",
   "year": 2025,
-  "doi": null,
+  "doi": "10.1109/GCWKSHPS68340.2025.11590853",
   "status": "published"
  },
  {
@@ -1016,7 +1016,7 @@
   "title": "FLEX: Low-Complexity 5D Beamspace Channel Estimation for mmWave MIMO-OFDM",
   "venue": "EUSIPCO 2025",
   "year": 2025,
-  "doi": null,
+  "doi": "10.23919/EUSIPCO63237.2025.11226647",
   "status": "published"
  },
  {
@@ -1163,7 +1163,7 @@
   "id": "C31",
   "type": "conference",
   "authors": "J. M. Mateos-Ramos, C. Häger, M. F. Keskin, L. L. Magoarou, and H. Wymeersch",
-  "title": "Low-Complexity Model-Driven Learning for Integrated Sensing and Communication",
+  "title": "Model-Driven End-to-End Learning for Integrated Sensing and Communication",
   "venue": "IEEE ICC 2023",
   "year": 2023,
   "doi": null,
